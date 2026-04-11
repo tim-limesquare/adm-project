@@ -479,6 +479,18 @@ footer {
 }
 
 /* Over mij */
+.over-mij-image {
+    img {
+        width: 100%;
+        border-radius: 15px;
+        margin-top: 19px;
+    }
+}
+.over-mij-content {
+    p {
+        max-width: 530px;
+    }
+}
 /* Visie Sectie Styling */
 .visie-section {
     padding: 100px 0;
@@ -490,15 +502,21 @@ footer {
     max-width: 800px;
     margin: 0 auto;
     position: relative;
+    h2 {
+        margin-bottom: 30px;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+    }
+    p {
+        margin-top: 10px;
+    }
 }
 
 .vision-subtitle {
     font-size: 1rem;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    color: #f28b00; /* De oranje kleur uit het logo */
-    margin-bottom: 20px;
+    margin-bottom: 80px;
     font-weight: 700;
+    
 }
 
 .vision-quote {
@@ -520,12 +538,70 @@ footer {
 .vision-quote::before {
     content: "“";
     position: absolute;
-    top: -40px;
+    top: -45px;
     left: 50%;
     transform: translateX(-50%);
     font-size: 5rem;
     color: rgba(242, 139, 0, 0.7); /* Transparant oranje */
     font-family: serif;
+}
+
+/* Opleiding & Ervaring Sectie */
+.ervaring-section {
+    text-align: center;
+    background-color: #ffffff; /* Of var(--background-color) als je afwisseling wil */
+
+    h2 {
+        margin-bottom: 50px;
+    }
+
+    .ervaring-card {
+        background-color: var(--background-color);
+        padding: 40px 25px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        border-bottom: 3px solid transparent;
+
+        &:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border-bottom: 3px solid var(--orange-color);
+
+            .ervaring-icon {
+                background-color: var(--blue-color);
+                color: #ffffff;
+            }
+        }
+
+        h3 {
+            font-size: 20px;
+            color: var(--blue-color);
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #555;
+            margin: 0;
+        }
+    }
+
+    .ervaring-icon {
+        width: 70px;
+        height: 70px;
+        background-color: rgba(47, 42, 126, 0.08); 
+        color: var(--blue-color);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+    }
 }
 
 /* Responsive aanpassing voor mobiel */

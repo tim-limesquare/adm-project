@@ -30,16 +30,68 @@
     <div class="visie-section component">
         <div class="container">
             <div class="vision-wrapper">
-                <h2 class="vision-subtitle">Mijn visie</h2>
+                <?php 
+                $vision_subtitle = function_exists('get_field') ? get_field('vision_subtitle') : get_post_meta(get_queried_object_id(), 'vision_subtitle', true); 
+                $vision_quote = function_exists('get_field') ? get_field('vision_quote') : get_post_meta(get_queried_object_id(), 'vision_quote', true); 
+                ?>
+                <h2 class="vision-subtitle"><?php echo esc_html($vision_subtitle ?: 'Mijn visie'); ?></h2>
                 <blockquote class="vision-quote">
                     <p>
-                        Ik geloof dat goede begeleiding begint bij vertrouwen. Vanuit rust, 
-                        duidelijkheid en structuur werken we samen aan jouw doelen.
+                        <?php echo wp_kses_post($vision_quote ?: 'Ik geloof dat goede begeleiding begint bij vertrouwen. Vanuit rust, duidelijkheid en structuur werken we samen aan jouw doelen.'); ?>
                     </p>
                 </blockquote>
             </div>
         </div>
     </div>
+
+    <div class="ervaring-section component">
+        <div class="container">
+            <?php 
+            $exp_section_title = function_exists('get_field') ? get_field('exp_section_title') : get_post_meta(get_queried_object_id(), 'exp_section_title', true); 
+            ?>
+            <h2><?php echo esc_html($exp_section_title ?: 'Opleiding & Ervaring'); ?></h2>
+            
+            <div class="ervaring-grid uk-child-width-1-2@s uk-child-width-1-4@m uk-grid-match" uk-grid>
+                
+                <?php 
+                for ($i = 1; $i <= 4; $i++) {
+                    $title_key = "exp_card_{$i}_title";
+                    $text_key = "exp_card_{$i}_text";
+                    
+                    $card_title = function_exists('get_field') ? get_field($title_key) : get_post_meta(get_queried_object_id(), $title_key, true);
+                    $card_text = function_exists('get_field') ? get_field($text_key) : get_post_meta(get_queried_object_id(), $text_key, true);
+
+                    $default_titles = [1 => 'Diploma', 2 => 'Specialistisch', 3 => 'Straathoekwerker', 4 => 'Ambulant'];
+                    $default_texts = [
+                        1 => 'Pedagogisch medewerker jeugdzorg niveau 4',
+                        2 => 'Werkervaring op een locatie voor specialistische jeugdzorg',
+                        3 => 'Praktijkervaring en contact maken direct in de wijk',
+                        4 => 'Brede werkervaring binnen de ambulante sector'
+                    ];
+                    ?>
+                    <div>
+                        <div class="ervaring-card">
+                            <div class="ervaring-icon">
+                                <?php if ($i == 1) : ?>
+                                    <svg width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                                <?php elseif ($i == 2) : ?>
+                                    <span uk-icon="icon: heart; ratio: 1.5"></span>
+                                <?php elseif ($i == 3) : ?>
+                                    <span uk-icon="icon: users; ratio: 1.5"></span>
+                                <?php else : ?>
+                                    <span uk-icon="icon: home; ratio: 1.5"></span>
+                                <?php endif; ?>
+                            </div>
+                            <h3><?php echo esc_html($card_title ?: $default_titles[$i]); ?></h3>
+                            <p><?php echo esc_html($card_text ?: $default_texts[$i]); ?></p>
+                        </div>
+                    </div>
+                <?php } ?>
+
+            </div>
+        </div>
+    </div>
+
 </main>
 
 <?php get_footer(); ?>  
