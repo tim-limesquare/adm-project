@@ -549,7 +549,7 @@ footer {
 /* Opleiding & Ervaring Sectie */
 .ervaring-section {
     text-align: center;
-    background-color: #ffffff; /* Of var(--background-color) als je afwisseling wil */
+    background-color: #ffffff;
 
     h2 {
         margin-bottom: 50px;
@@ -601,6 +601,65 @@ footer {
         align-items: center;
         justify-content: center;
         transition: all 0.3s ease;
+    }
+}
+/* --- Begeleiding Hero Sectie met Transparante Overlay --- */
+.begeleiding-hero {
+    position: relative;
+    background-size: cover;
+    background-position: center top 40%;
+    background-repeat: no-repeat;
+    padding: 140px 0; /* Geeft de hero lekker veel hoogte */
+    z-index: 1;
+    text-align: center;
+}
+
+/* De transparante kleurlaag OVER de afbeelding, maar ONDER de tekst */
+.begeleiding-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    /* Dit is jouw donkerblauwe kleur (#2f2a7e), maar dan 85% dekkend */
+    background-color: rgba(47, 42, 126, 0.30); 
+    z-index: -1; 
+}
+
+/* Zorg dat de tekst goed opvalt tegen de donkere overlay */
+.begeleiding-hero h1,
+.begeleiding-hero p {
+    color: #ffffff;
+    position: relative;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3); /* Zorgt voor extra leesbaarheid */
+}
+
+.begeleiding-hero h1 {
+    font-size: 46px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.begeleiding-hero p {
+    font-size: 22px;
+    max-width: 700px;
+    margin: 0 auto;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+/* Responsive voor mobiel */
+@media (max-width: 768px) {
+    .begeleiding-hero {
+        padding: 80px 0;
+    }
+    .begeleiding-hero h1 {
+        font-size: 32px;
+    }
+    .begeleiding-hero p {
+        font-size: 18px;
     }
 }
 
