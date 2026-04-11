@@ -478,22 +478,62 @@ footer {
     }
 }
 
-.float {
-        position: fixed;
-        width: 60px;
-        height: 60px;
-        bottom: 40px;
-        right: 40px;
-        background-color: #25d366;
-        color: #FFF;
-        border-radius: 50px;
-        text-align: center;
-        font-size: 30px;
-        box-shadow: 2px 2px 3px #999;
-        z-index: 100;
-    }
+/* Over mij */
+/* Visie Sectie Styling */
+.visie-section {
+    padding: 100px 0;
+    background-color: #f9fbfd;
+    text-align: center;
+}
 
-    .my-float {
-        height: 40px;
-        width: 40px;
+.vision-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.vision-subtitle {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #f28b00; /* De oranje kleur uit het logo */
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.vision-quote {
+    border: none;
+    padding: 0;
+    margin: 0;
+    position: relative;
+}
+
+.vision-quote p {
+    font-size: 1.8rem; /* Lekker groot voor impact */
+    line-height: 1.5;
+    color: var(--blue-color); /* De diepblauwe kleur uit het logo */
+    font-style: italic;
+    font-weight: 400;
+}
+
+/* Subtiel decoratie-element: grote aanhalingstekens */
+.vision-quote::before {
+    content: "“";
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 5rem;
+    color: rgba(242, 139, 0, 0.7); /* Transparant oranje */
+    font-family: serif;
+}
+
+/* Responsive aanpassing voor mobiel */
+@media (max-width: 768px) {
+    .vision-quote p {
+        font-size: 1.4rem;
     }
+    .visie-section {
+        padding: 60px 0;
+    }
+}

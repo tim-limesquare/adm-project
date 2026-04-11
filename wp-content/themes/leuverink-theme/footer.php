@@ -62,5 +62,6 @@
 		</div>
 	</footer>
 	<?php wp_footer(); ?>
+	<?php get_template_part('includes/sticky-whatsapp'); ?>
 </body>
 </html>
