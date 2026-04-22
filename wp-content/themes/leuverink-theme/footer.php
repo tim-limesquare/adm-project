@@ -13,7 +13,7 @@
 			</div>
 			<div class="top-footer" uk-grid>
 				<div class="intro-footer  uk-width-1-3@m" > 
-					<p><?php echo esc_html($footer_text ?: 'Neem gerust contact met ons op voor meer informatie over onze diensten.'); ?></p>
+					<p><?php echo esc_html($footer_text ?: 'Neem gerust contact met mij op voor meer informatie over mijn diensten.'); ?></p>
                 </div>
 				<div class="footer-contact  uk-width-1-3@m">
 					<?php if ($footer_telefoon) : ?>
