@@ -33,5 +33,3 @@ function leuverink_setup() {
 }
 add_action('after_setup_theme', 'leuverink_setup');
 
-// Registreer lokale ACF-veldgroep voor hero component (image, title, intro)
-// NOTE: ACF field group registration moved to acf-json for editor management.

@@ -47,8 +47,7 @@
             <div class="container">
                 <div class="main-menu" uk-width-1-6>
                     <div class="site-logo">
-                        <!-- LOGO -->
-                        <a href="<?php echo home_url(); ?>">
+                        <a href="/">
                             <img src="<?php echo get_template_directory_uri(); ?>/assets/img/leuverink_logo.svg" alt="<?php bloginfo('name'); ?>">
                         </a>
                     </div>

@@ -29,11 +29,6 @@
                     <p><?php echo esc_html(get_field('ondersteuning_tekst') ?: 'Ik help je graag bij diverse uitdagingen in het dagelijks leven. Samen kijken we naar wat jij nodig hebt.'); ?></p>
                 </div>
                 <div class="uk-width-2-3@m">
-                    <?php 
-                    $lijst_items = function_exists('get_field') ? get_field('ondersteuning_lijst') : get_post_meta($pid, 'ondersteuning_lijst', true);
-                    if($lijst_items) : 
-                        echo $lijst_items; // ACF Wysiwyg geeft al de <ul> mee
-                    else : ?>
                         <ul class="checkmark-list">
                             <li>Structuur aanbrengen in de dag</li>
                             <li>Emotieregulatie</li>
@@ -44,7 +39,6 @@
                             <li>(Zelfstandig) functioneren</li>
                             <li>Ouders ontlasten</li>
                         </ul>
-                    <?php endif; ?>
                 </div>
             </div>
         </div>
@@ -80,17 +74,17 @@
                 <div class="uk-width-2-3@m text-holder">
                     <?php 
                     $pid = get_queried_object_id();
-                    $footer_cta_title = function_exists('get_field') ? get_field('footer_cta_titel') : get_post_meta($pid, 'footer_cta_titel', true);
-                    $footer_cta_text = function_exists('get_field') ? get_field('footer_cta_tekst') : get_post_meta($pid, 'footer_cta_tekst', true);
+                    $begeleiding_cta_title = function_exists('get_field') ? get_field('begeleiding_cta_titel') : get_post_meta($pid, 'begeleiding_cta_titel', true);
+                    $begeleiding_cta_text = function_exists('get_field') ? get_field('begeleiding_cta_tekst') : get_post_meta($pid, 'begeleiding_cta_tekst', true);
                     ?>
-                    <h2><?php echo esc_html($footer_cta_title ?: 'Hoe werk ik?'); ?></h2>
-                    <p><?php echo esc_html($footer_cta_text ?: 'De begeleiding wordt afgestemd op jouw situatie en doelen. We werken praktisch, duidelijk en stap voor stap.'); ?></p>
+                    <h2><?php echo esc_html($begeleiding_cta_title ?: 'Hoe werk ik?'); ?></h2>
+                    <p><?php echo esc_html($begeleiding_cta_text ?: 'De begeleiding wordt afgestemd op jouw situatie en doelen. We werken praktisch, duidelijk en stap voor stap.'); ?></p>
                 </div>
                 <div class="uk-width-1-3@m button-holder">
                     <div class="cta-button">
-                        <?php $footer_cta_link = get_field('footer_cta_link') ?: get_post_meta($pid, 'footer_cta_link', true); ?>
-                        <a href="<?php echo esc_url($footer_cta_link ?: '/werkwijze'); ?>">
-                            <?php echo esc_html(get_field('footer_cta_link_tekst') ?: 'Lees meer'); ?>
+                        <?php $begeleiding_cta_link = get_field('begeleiding_cta_link') ?: get_post_meta($pid, 'begeleiding_cta_link', true); ?>
+                        <a href="<?php echo esc_url($begeleiding_cta_link ?: '/werkwijze'); ?>">
+                            <?php echo esc_html(get_field('begeleiding_cta_link_tekst') ?: 'Lees meer'); ?>
                             <div class="chevron-wrapper">
                                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/chevron-direction-right-white-icon.svg" alt="Chevron" class="chevron-icon white">
                                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/chevron-direction-right-icon.svg" alt="Chevron" class="chevron-icon black">

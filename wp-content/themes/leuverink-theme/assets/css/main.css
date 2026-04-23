@@ -50,6 +50,7 @@ header .nav-list li a {
     }
 }
 
+
 .main-menu {
     display: flex;
     justify-content: space-between;
@@ -909,3 +910,168 @@ footer {
     z-index: -1;
 }
 
+/* --- Contact Hero (No Image) --- */
+.contact-hero {
+    background-color: var(--blue-color); /* Of een hele lichte kleur zoals #f8f9fa */
+    color: white;
+    padding: 120px 0 80px;
+    text-align: center;
+}
+
+.contact-hero h1 {
+    color: white;
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.contact-hero .intro-text {
+    font-size: 20px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* --- Formulier Sectie --- */
+.contact-form-section {
+    background-color: #fff;
+    padding: 80px 0;
+}
+
+.contact-info h3 {
+    color: var(--blue-color);
+    font-weight: 700;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--orange-color);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.form-holder {
+    padding: 60px;
+    background-color: var(--background-color);
+}
+
+.form-holder h2 {
+    font-size: 24px;
+    color: var(--blue-color);
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.form-holder .gform_wrapper input:not([type="submit"]):not([type="button"]):not([type="hidden"]),
+.form-holder .gform_wrapper textarea,
+.form-holder .gform_wrapper select {
+    width: 100% !important;
+    padding: 15px !important;
+    border: 1px solid #ddd !important;
+    border-radius: 8px !important;
+    margin-bottom: 10px !important;
+    box-sizing: border-box;
+}
+
+.form-holder .gform_footer input[type="submit"],
+.form-holder .gform_button {
+    background-color: var(--orange-color) !important;
+    color: white !important;
+    border: none !important;
+    padding: 15px 40px !important;
+    border-radius: 50px !important;
+    font-weight: 700 !important;
+    cursor: pointer !important;
+    transition: 0.3s ease !important;
+}
+
+.form-holder .gform_footer input[type="submit"]:hover,
+.form-holder .gform_button:hover {
+    background-color: var(--blue-color) !important;
+}
+
+.form-holder .gfield_label {
+    display: none;
+}
+
+.page-id-31 .title-footer, .page-id-31 .top-footer{
+    display: none;
+}
+
+/* --- Klachten Pagina Styling --- */
+.klachten-intro {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.klachten-intro p {
+    margin-bottom: 20px;
+}
+
+.klachten-intro a {
+    color: var(--blue-color, #2b3990); /* Gebruikt je bestaande blauw */
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.klachten-intro a:hover {
+    color: var(--orange-color, #e45b35); /* Gebruikt je bestaande oranje */
+}
+
+/* Tussenkopje */
+.klachten-heading {
+    color: var(--blue-color, #2b3990);
+    margin: 50px 0 30px;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+/* Grid layout voor de maatregelen */
+.procedures-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+@media (min-width: 768px) {
+    .procedures-grid {
+        grid-template-columns: 1fr 1fr; /* 2 kolommen op grotere schermen */
+    }
+}
+
+/* De kaarten met een duidelijke scheiding */
+.procedure-card {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-top: 4px solid var(--orange-color, #e45b35); /* Oranje rand aan de bovenkant voor herkenbaarheid */
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.procedure-card h3 {
+    color: var(--blue-color, #2b3990);
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.procedure-card p {
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.procedure-card p:last-child {
+    margin-bottom: 0;
+}
+
+.procedure-card ul {
+    color: #444;
+    line-height: 1.6;
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-left: 20px;
+}
+
+.procedure-card li {
+    margin-bottom: 8px;
+}

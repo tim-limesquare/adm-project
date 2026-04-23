@@ -23,7 +23,7 @@
                         <ul>
                             <li>Naam</li>
                             <li>E-mailadres</li>
-                            <li>Telefoonnummer (optioneel)</li>
+                            <li>Telefoonnummer</li>
                             <li>Inhoud van uw bericht</li>
                         </ul>
 
