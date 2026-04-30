@@ -284,6 +284,9 @@ footer {
         margin-top: 40px;
     }
 }
+.keurmerk-intro {
+    text-align: center;
+}
 
 
 .bottom-footer {
@@ -485,16 +488,27 @@ footer {
 .over-mij-content {
     p {
         max-width: 530px;
+        color: white;
+        font-weight: 400;
+    }
+    h2 {
+        color: white;
     }
 }
-.over-mij-intro-two {
-    margin: 40px 0;
-    text-align: center;
-    background-color: white;
-    padding: 40px;
-    border-radius: 15px;
+.over-mij-section {
+    background-color: var(--blue-color);
+}
+.over-mij-section.component {
+    padding-bottom: 30px;
+}
+.over-mij-content-two {
+    background-color: var(--blue-color);
+    padding-bottom: 40px;
     p {
+        font-size: 18px;
+        line-height: 1.6;
         font-weight: 400;
+        color: white;
     }
 }
 /* Visie Sectie Styling */
@@ -729,7 +743,7 @@ footer {
 
 /* De verticale lijn tussen de kolommen (UIkit override) */
 .uk-grid-divider>:not(.uk-first-column)::before {
-    border-left: 1px solid #000000 !important;
+    border-left: 1px solid #cccccc !important;
 }
 
 @media (max-width: 960px) {

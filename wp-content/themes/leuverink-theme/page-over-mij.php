@@ -23,13 +23,23 @@
                     <?php endif; ?>
                 </div>
             </div>
-            <div class="over-mij-intro-two">
-                  <?php if (function_exists('get_field')) { $about_hero_intro_2 = get_field('about_hero_intro_2'); } else { $about_hero_intro_2 = get_post_meta(get_queried_object_id(), 'about_hero_intro_2', true); } ?>
-                    <?php echo wpautop(esc_html($about_hero_intro_2 ?: 'Mijn naam is Rob Leuverink en ik werk als ambulant hulpverlener.
-                        Ik heb ruime ervaring in het begeleiden van jongeren en volwassenen met ADHD, autisme, psychische kwetsbaarheid en een licht verstandelijke beperking (LVB) of zwakbegaafdheid.
-                        In mijn begeleiding kijk ik verder dan een diagnose. Ik richt me op wie iemand is, wat iemand nodig heeft en hoe we samen kunnen bouwen aan meer rust, structuur en zelfvertrouwen in het dagelijks leven.
-                        In mijn werk vind ik het belangrijk dat jij je gehoord en begrepen voelt. Iedereen is anders, daarom lever ik maatwerk.
-                        Ik ben er voor jou, op jouw manier. Samen gaan we aan de slag om jouw doelen te bereiken en het leven te creëren dat jij wilt.')); ?>
+            
+        </div>
+    </div>
+
+    <div class="over-mij-content-two" component>
+        <div class="container">
+            <div>
+                <div class="over-mij-intro-two">
+                    <?php if (function_exists('get_field')) { $about_hero_intro_2 = get_field('about_hero_intro_2'); } else { $about_hero_intro_2 = get_post_meta(get_queried_object_id(), 'about_hero_intro_2', true); } ?>
+                        <?php echo wpautop(esc_html($about_hero_intro_2 ?: '.')); ?>
+                        <?php if (function_exists('get_field')) { $about_hero_intro_3 = get_field('about_hero_intro_3'); } else { $about_hero_intro_3 = get_post_meta(get_queried_object_id(), 'about_hero_intro_3', true); } ?>
+                        <?php echo wpautop(esc_html($about_hero_intro_3 ?: '')); ?> 
+                </div>
+                <div class="over-mij-intro-three">
+                       
+                </div>
+            </div>            
         </div>
     </div>
 
@@ -49,6 +59,8 @@
             </div>
         </div>
     </div>
+
+    <?php get_template_part('template-parts/slogan-strip', null, array('set' => 'persoonlijk')); ?>
 
     <div class="ervaring-section component">
         <div class="container">
