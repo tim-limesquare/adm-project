@@ -54,6 +54,9 @@
 					<p class="privacy-policy">
 						<a href="<?php echo esc_url(get_permalink(get_page_by_path('privacy-policy'))); ?>">Privacybeleid</a>
 					</p>
+					<p class="terms-of-service">
+						<a href="http://roblocal.local/wp-content/uploads/2026/04/Leuverink-Ambulante-Hulpverlening-Algemene-Voorwaarden-.pdf" target="_blank">Algemene Voorwaarden</a>
+					</p>
 				</div>
 				<div class="bottom-footer-right">
 					<p class="copyright">&copy; <?php echo date('Y'); ?> Leuverink Ambulante Hulpverlening</p>

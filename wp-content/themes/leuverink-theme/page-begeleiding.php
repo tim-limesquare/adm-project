@@ -21,28 +21,48 @@
         </div>
     </div>
 
-    <div class="ondersteuning-lijst-section component">
-        <div class="container">
-            <div class="uk-grid-large" uk-grid>
-                <div class="uk-width-1-3@m">
-                    <h2><?php echo esc_html(get_field('ondersteuning_titel') ?: 'Ondersteuning bij:'); ?></h2>
-                    <p><?php echo esc_html(get_field('ondersteuning_tekst') ?: 'Ik help je graag bij diverse uitdagingen in het dagelijks leven. Samen kijken we naar wat jij nodig hebt.'); ?></p>
-                </div>
-                <div class="uk-width-2-3@m">
-                        <ul class="checkmark-list">
-                            <li>Structuur aanbrengen in de dag</li>
-                            <li>Emotieregulatie</li>
-                            <li>Sociale vaardigheden & situaties begrijpen</li>
-                            <li>Zelfstandigheid vergroten</li>
-                            <li>Omgaan met diagnoses zoals autisme of ADHD</li>
-                            <li>Overprikkeling en stress verminderen</li>
-                            <li>(Zelfstandig) functioneren</li>
-                            <li>Ouders ontlasten</li>
-                        </ul>
-                </div>
-            </div>
-        </div>
+    <div class="begeleiding-lijst-section component">
+    <div class="container">
+        <h2 class="begeleiding-hoofdtitel">Begeleiding</h2>
+        
+        <div class="uk-grid-divider uk-child-width-1-2@m uk-grid-large" uk-grid>
+    <!-- Kolom Blij van wordt -->
+    <div class="begeleiding-blij-van-wordt">
+        <h3 class="begeleiding-subtitel">Activiteiten waar jij blij van wordt:</h3>
+        <ul class="arrow-list">
+            <li>(Duo)fiets</li>
+            <li>Treinen spotten</li>
+            <li>Samen naar de sportschool</li>
+            <li>Klimmen</li>
+            <li>Wandelen</li>
+            <li>Voetballen</li>
+            <li>Basketballen</li>
+            <li>Zwemmen</li>
+            <li>Vrachtauto’s spotten</li>
+            <li>Bowling</li>
+            <li>Naar de film</li>
+            <li>Bezoek Dierentuin</li>
+            <li>Bezoek attractiepark</li>
+        </ul>
     </div>
+
+    <!-- Kolom Ondersteuning -->
+    <div class="begeleiding-ondersteuning">
+        <h3 class="begeleiding-subtitel">Activiteiten waarbij jij ondersteuning kunt krijgen:</h3>
+        <ul class="arrow-list">
+            <li>Verwerken van post</li>
+            <li>Contact onderhouden met medische specialisten</li>
+            <li>Gezamenlijk beheren van je agenda</li>
+            <li>Opstellen en uitvoeren van een planbord</li>
+            <li>Laagdrempelig advies richting betrokken instanties</li>
+            <li>Samen boodschappen doen</li>
+            <li>Begeleiding naar afspraken (zoals ziekenhuis, huisarts, enz.)</li>
+            <li>Ontlasten van dagelijkse taken</li>
+        </ul>
+    </div>
+    </div>
+    </div>
+</div>
 
     <div class="voor-wie-section component">
         <div class="container">

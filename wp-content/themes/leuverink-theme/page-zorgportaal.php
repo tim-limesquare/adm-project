@@ -16,55 +16,87 @@
                 <div class="klachten-intro">
                     <p>Bent u ergens ontevreden over, of heeft u een klacht over onze zorg? We gaan graag met u in gesprek en op zoek naar een oplossing.</p>
                     <p>Wilt of kunt u de klacht niet bespreekbaar maken met ons, of wenst u onafhankelijke ondersteuning hierbij, dan kunt contact opnemen met Klachtenportaal Zorg. Klachtenportaal Zorg is een externe organisatie waar we zijn aangesloten om onvrede en klachten over onze zorg te helpen oplossen.</p>
-                    <p>Heeft u uw klacht of onvrede opgestuurd, dan beoordeelt Klachtenportaal Zorg of deze voldoet aan de voorwaarden deze in behandeling te nemen en welke procedure erbij past.<br>
-                    Als er informatie ontbreekt of onduidelijk is, nemen zij contact met u op om het volledig te maken en ervoor te zorgen dat de klachtenprocedure goed opgestart wordt.</p>
+                    <p>Heeft u uw klacht of onvrede opgestuurd, dan beoordeelt Klachtenportaal Zorg of deze voldoet aan de voorwaarden deze in behandeling te nemen en welke procedure erbij past.</p>
                     <p>Wilt u advies over hoe u om kunt gaan met een situatie waar u ontevreden over bent? Ook dan kunt u contact opnemen met Klachtenportaal Zorg. U start dan nog geen procedure op.</p>
-                    <p>Geef uw klacht door met het klachtenformulier op de website van Klachtenportaal Zorg. U kunt ook een e-mail sturen aan <a href="mailto:info@klachtenportaalzorg.nl">info@klachtenportaalzorg.nl</a>. Weet u niet welke klachtenprocedure voor u geldt? Ook daar kan Klachtenportaal Zorg u mee helpen.</p>
-                    <p>Het doel blijft het oplossen van onvrede en klachten.</p>
+                    
+                    <!-- Flyer button bij de intro -->
+                    <a href="URL_NAAR_FLYER_WKKGZ" target="_blank" class="pdf-button main-btn">
+                        <span uk-icon="icon: download"></span> 2026 Flyer Wkkgz
+                    </a>
                 </div>
 
                 <h2 class="klachten-heading">Welke klachtenprocedures zijn er ook alweer?</h2>
 
                 <div class="procedures-grid">
                     
+                    <!-- Wkkgz Card -->
                     <div class="procedure-card">
                         <h3>Wet kwaliteit klachten en geschillen zorg (Wkkgz)</h3>
                         <p>Bestaat uit:</p>
                         <ul>
                             <li>Een klachtenprocedure en/of bemiddeling door een onafhankelijke klachtenfunctionaris;</li>
-                            <li>Toegang tot de Geschillencommissie KPZ, voor een bindende uitspraak over een behandelde klacht. U kunt de klacht als geschil voorleggen aan de geschillencommissie als u niet tevreden bent over de door ons geboden oplossing na het doorlopen van de klachtenprocedure.</li>
+                            <li>Toegang tot de Geschillencommissie KPZ.</li>
                         </ul>
-                        <p>Wkkgz zorg is alle zorg, denk aan Wlz en Pgb zorg. Uitgesloten zijn: Jeugdzorg vallend onder de Jeugdwet, onvrijwillige/gedwongen zorg (hier gelden Wzd en Wvggz) en WMO zorg bij zorgaanbieders die uitsluitend WMO zorg bieden.</p>
+                        <p>Wkkgz zorg is alle zorg, denk aan Wlz en Pgb zorg.</p>
+                        
+                        <div class="card-buttons">
+                            <a href="URL_NAAR_KLACHTENREGLEMENT" target="_blank" class="pdf-button-small">
+                                <span uk-icon="icon: file-text"></span> Klachtenreglement Wkkgz
+                            </a>
+                            <a href="URL_NAAR_GESCHILLENREGLEMENT" target="_blank" class="pdf-button-small">
+                                <span uk-icon="icon: file-text"></span> Geschillenreglement Wkkgz
+                            </a>
+                        </div>
                     </div>
 
+                    <!-- WMO Card -->
                     <div class="procedure-card">
                         <h3>Wet maatschappelijke ondersteuning (WMO)</h3>
                         <p>Bestaat uit:</p>
                         <ul>
-                            <li>Een klachtencommissie die na hoor en wederhoor een uitspraak doet over de mate van de gegrondheid van een klacht.</li>
+                            <li>Een klachtencommissie die na hoor en wederhoor een uitspraak doet.</li>
                         </ul>
-                        <p>De WMO procedure wordt alleen gevoerd als de zorgaanbieder uitsluitend Wmo zorg levert en de gemeente van mening is dat deze klachtenprocedure volstaat. Anders wordt de Wkkgz procedure gevolgd.</p>
+                        <p>De WMO procedure wordt alleen gevoerd als de zorgaanbieder uitsluitend Wmo zorg levert.</p>
                     </div>
 
+                    <!-- Jeugdzorg Card -->
                     <div class="procedure-card">
                         <h3>Jeugdzorg vallend onder de Jeugdwet</h3>
                         <p>Bestaat uit:</p>
                         <ul>
-                            <li>Rechtstreekse toegang tot de klachtencommissie Jeugdzorg voor een uitspraak over de gegrondheid van een klacht (of onderdelen daarvan) aangevuld met een advies aan de zorgaanbieder;</li>
-                            <li>Klachtenportaal Zorg biedt altijd bemiddeling aan voor klagers die verwachten dat de klacht op die wijze opgelost zou kunnen worden.</li>
+                            <li>Rechtstreekse toegang tot de klachtencommissie Jeugdzorg;</li>
+                            <li>Bemiddeling via Klachtenportaal Zorg.</li>
                         </ul>
+                        <div class="card-buttons">
+                            <a href="URL_NAAR_KLACHTENREGLEMENT_JEUGD" target="_blank" class="pdf-button-small">
+                                <span uk-icon="icon: file-text"></span> Klachtenreglement Jeugd
+                            </a>
+                        </div>
                     </div>
 
+                    <!-- Wzd Card -->
                     <div class="procedure-card">
-                        <h3>Wet Zorg en dwang, de Wzd</h3>
+                        <h3>Wet Zorg en dwang (Wzd)</h3>
                         <p>Bestaat uit:</p>
                         <ul>
-                            <li>Een klachtencommissie die binnen 2 tot 4 weken een uitspraak doet over de maatregel waar de klacht over gaat.</li>
+                            <li>Een klachtencommissie die binnen 2 tot 4 weken een uitspraak doet over de maatregel.</li>
                         </ul>
-                        <p>De Wzd is van toepassing als er onvrijwillige zorg wordt geleverd aan mensen met een verstandelijke beperking, of een psychogeriatrische aandoening. De zorgorganisatie dient een Wzd beleid te voeren en daarin deze klachtenregeling als extra optie te hebben gekozen.</p>
                     </div>
-
                 </div>
+
+                <!-- Algemene Documenten Onderaan -->
+                <div class="algemene-documenten">
+                    <h2 class="klachten-heading">Algemene documenten</h2>
+                    <div class="document-buttons-row">
+                        <a href="URL_NAAR_ALGEMENE_VOORWAARDEN" target="_blank" class="pdf-button secondary-btn">
+                            <span uk-icon="icon: info"></span> Algemene voorwaarden
+                        </a>
+                        <a href="URL_NAAR_PRIVACYREGLEMENT" target="_blank" class="pdf-button secondary-btn">
+                            <span uk-icon="icon: lock"></span> Privacyreglement
+                        </a>
+                    </div>
+                </div>
+
             </div>
         </div>
     </div>

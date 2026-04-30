@@ -487,6 +487,16 @@ footer {
         max-width: 530px;
     }
 }
+.over-mij-intro-two {
+    margin: 40px 0;
+    text-align: center;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    p {
+        font-weight: 400;
+    }
+}
 /* Visie Sectie Styling */
 .visie-section {
     padding: 100px 0;
@@ -603,15 +613,21 @@ footer {
 .begeleiding-hero {
     position: relative;
     background-size: cover;
-    background-position: center top 40%;
+    background-position: center center; 
     background-repeat: no-repeat;
-    padding: 140px 0 350px; /* Geeft de hero lekker veel hoogte */
+    
+    min-height: 60vh; 
+    padding: 40px 20px; 
+    
+    display: flex; 
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
     z-index: 1;
     text-align: center;
-    height: 100px;
 }
 
-/* De transparante kleurlaag OVER de afbeelding, maar ONDER de tekst */
 .begeleiding-hero::before {
     content: '';
     position: absolute;
@@ -670,40 +686,57 @@ footer {
     margin-top: 10px;
 }
 
-/* --- Ondersteuning Checkmark Lijst --- */
-.ondersteuning-lijst-section.component {
-    background-color: white;
+/* --- Begeleiding Sectie (Moekotte stijl) --- */
+.begeleiding-lijst-section.component {
+    background-color: #ffffff;
+    padding: 80px 0;
+    h2 {
+        margin-bottom: 40px;
+    }
+    h3 {
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
 }
-.checkmark-list {
+
+.begeleiding-hoofdtitel {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+
+.arrow-list {
     list-style: none;
     padding: 0;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr); /* Twee kolommen naast elkaar */
-    gap: 15px 30px;
-    
 }
 
-.checkmark-list li {
+.arrow-list li {
     position: relative;
-    padding-left: 35px;
-    font-size: 18px;
-    color: black;
-    line-height: 1.4;
+    font-size: 17px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 15px;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
 }
 
-/* Het vinkje */
-.checkmark-list li::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    width: 22px;
-    height: 22px;
-    background-color: var(--orange-color);
-    mask: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E") no-repeat center;
-    -webkit-mask: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E") no-repeat center;
-    border-radius: 5px;
+
+.arrow-list li::before {
+    content: url('../img/arrow-right.svg');
+    margin-right: 10px;
+}
+
+/* De verticale lijn tussen de kolommen (UIkit override) */
+.uk-grid-divider>:not(.uk-first-column)::before {
+    border-left: 1px solid #000000 !important;
+}
+
+@media (max-width: 960px) {
+    .begeleiding-hoofdtitel {
+        font-size: 28px;
+        margin-bottom: 40px;
+    }
 }
 
 .begeleiding-cta-section {
@@ -816,9 +849,6 @@ footer {
     .text-holder {
         display: flex;
         flex-direction: column;
-        justify-content: center; 
-        align-items: center;     
-        text-align: center;
         width: 100%;
         height: 100%;            
         padding-left: 0;
@@ -826,16 +856,16 @@ footer {
 }
 
 .werkwijze-hero h1 {
-    font-size: 48px;
+    font-size: 40px;
     font-weight: 800;
     color: var(--blue-color);
     margin-bottom: 10px;
+    text-align: center;
 }
 
 .werkwijze-hero .subtitle {
-    font-size: 24px;
-    color: var(--orange-color);
-    font-weight: 600;
+    font-size: 20px;
+    font-weight: 500;
     margin-bottom: 25px;
 }
 
@@ -1074,4 +1104,77 @@ footer {
 
 .procedure-card li {
     margin-bottom: 8px;
+}
+
+/* --- Button Styling --- */
+.card-buttons {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.pdf-button-small {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #f4f4f4;
+    color: var(--blue-color, #2b3990);
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 1px solid #e5e5e5;
+    text-decoration: none !important;
+}
+
+.pdf-button-small:hover {
+    background-color: var(--orange-color, #e45b35);
+    color: white;
+    border-color: var(--orange-color, #e45b35);
+}
+
+.document-buttons-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.pdf-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: 0.3s;
+}
+
+.main-btn {
+    background-color: white;
+    border: 1px solid var(--blue-color, #2b3990);
+}
+
+.secondary-btn {
+    background-color: var(--blue-color, #2b3990);
+    color: white;
+}
+
+.pdf-button:hover {
+    opacity: 0.9;
+    color: white;
+    border-color: var(--orange-color);
+}
+
+.algemene-documenten {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+/* UIkit iconen kleur correctie in buttons */
+.pdf-button-small span, .pdf-button span {
+    flex-shrink: 0;
 }
