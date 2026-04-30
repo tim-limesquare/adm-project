@@ -20,7 +20,7 @@
                     <p>Wilt u advies over hoe u om kunt gaan met een situatie waar u ontevreden over bent? Ook dan kunt u contact opnemen met Klachtenportaal Zorg. U start dan nog geen procedure op.</p>
                     
                     <!-- Flyer button bij de intro -->
-                    <a href="URL_NAAR_FLYER_WKKGZ" target="_blank" class="pdf-button main-btn">
+                    <a href="http://roblocal.local/wp-content/uploads/2026/04/2026-Flyer-Wkkgz-KPZ.pdf" target="_blank" class="pdf-button main-btn">
                         <span uk-icon="icon: download"></span> 2026 Flyer Wkkgz
                     </a>
                 </div>
@@ -40,10 +40,10 @@
                         <p>Wkkgz zorg is alle zorg, denk aan Wlz en Pgb zorg.</p>
                         
                         <div class="card-buttons">
-                            <a href="URL_NAAR_KLACHTENREGLEMENT" target="_blank" class="pdf-button-small">
+                            <a href="http://roblocal.local/wp-content/uploads/2026/04/2026-Klachtenreglement-Wkkgz-KPZ.pdf" target="_blank" class="pdf-button-small">
                                 <span uk-icon="icon: file-text"></span> Klachtenreglement Wkkgz
                             </a>
-                            <a href="URL_NAAR_GESCHILLENREGLEMENT" target="_blank" class="pdf-button-small">
+                            <a href="http://roblocal.local/wp-content/uploads/2026/04/2026-Geschillenreglement-Wkkgz-KPZ.pdf" target="_blank" class="pdf-button-small">
                                 <span uk-icon="icon: file-text"></span> Geschillenreglement Wkkgz
                             </a>
                         </div>
@@ -57,6 +57,11 @@
                             <li>Een klachtencommissie die na hoor en wederhoor een uitspraak doet.</li>
                         </ul>
                         <p>De WMO procedure wordt alleen gevoerd als de zorgaanbieder uitsluitend Wmo zorg levert.</p>
+                        <div class="card-buttons">
+                            <a href="http://roblocal.local/wp-content/uploads/2026/04/2026-Klachtenreglement-WMO-KPZ.pdf" target="_blank" class="pdf-button-small">
+                                <span uk-icon="icon: file-text"></span> Klachtenreglement WMO
+                            </a>
+                        </div>
                     </div>
 
                     <!-- Jeugdzorg Card -->
@@ -67,11 +72,7 @@
                             <li>Rechtstreekse toegang tot de klachtencommissie Jeugdzorg;</li>
                             <li>Bemiddeling via Klachtenportaal Zorg.</li>
                         </ul>
-                        <div class="card-buttons">
-                            <a href="URL_NAAR_KLACHTENREGLEMENT_JEUGD" target="_blank" class="pdf-button-small">
-                                <span uk-icon="icon: file-text"></span> Klachtenreglement Jeugd
-                            </a>
-                        </div>
+                        
                     </div>
 
                     <!-- Wzd Card -->
@@ -88,10 +89,10 @@
                 <div class="algemene-documenten">
                     <h2 class="klachten-heading">Algemene documenten</h2>
                     <div class="document-buttons-row">
-                        <a href="URL_NAAR_ALGEMENE_VOORWAARDEN" target="_blank" class="pdf-button secondary-btn">
+                        <a href="http://roblocal.local/wp-content/uploads/2026/04/2026-Algemene-voorwaarden-KPZ.pdf" target="_blank" class="pdf-button secondary-btn">
                             <span uk-icon="icon: info"></span> Algemene voorwaarden
                         </a>
-                        <a href="URL_NAAR_PRIVACYREGLEMENT" target="_blank" class="pdf-button secondary-btn">
+                        <a href="http://roblocal.local/wp-content/uploads/2026/04/2026-Privacyreglement-KPZ.pdf" target="_blank" class="pdf-button secondary-btn">
                             <span uk-icon="icon: lock"></span> Privacyreglement
                         </a>
                     </div>

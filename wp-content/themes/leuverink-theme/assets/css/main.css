@@ -724,7 +724,7 @@ footer {
 
 .arrow-list li::before {
     content: url('../img/arrow-right.svg');
-    margin-right: 10px;
+    margin-right: 20px;
 }
 
 /* De verticale lijn tussen de kolommen (UIkit override) */
