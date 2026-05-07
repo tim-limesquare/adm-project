@@ -88,6 +88,22 @@
         </div>
     </div>
 
+    <div class="slogan-section component"> 
+        <div class="container">
+            <div class="slogan-title">
+                <h2>Persoonlijke begeleiding</h2>
+            </div>
+            <div class="slogan-content">
+                <ul uk-grid>
+                    <li class="slogan-card uk-width-1-4@m">Begeleiding die écht bij je past</li>
+                    <li class="slogan-card uk-width-1-4@m">Samen werken aan wat wél lukt</li>
+                    <li class="slogan-card uk-width-1-4@m">Op jouw tempo, met jouw kracht </li>
+                    <li class="slogan-card uk-width-1-4@m">Positieve benadering op de voorgrond</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
     <div class="begeleiding-cta-section component">
         <div class="container">
             <div class="uk-flex-middle" uk-grid>

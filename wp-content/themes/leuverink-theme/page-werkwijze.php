@@ -59,6 +59,22 @@
             </div>
         </div>
     </div>
+
+    <div class="slogan-section component"> 
+        <div class="container">
+            <div class="slogan-title">
+                <h2>Praktisch & resultaatgericht</h2>
+            </div>
+            <div class="slogan-content">
+                <ul uk-grid>
+                    <li class="slogan-card uk-width-1-4@m">Kleine stappen, groot verschil</li>
+                    <li class="slogan-card uk-width-1-4@m">Van vastlopen naar vooruitgant</li>
+                    <li class="slogan-card uk-width-1-4@m">Grip op je dag, stap voor stap</li>
+                    <li class="slogan-card uk-width-1-4@m">Samenbouwen aan zelfstandigheid</li>
+                </ul>
+            </div>
+        </div>
+    </div>
 </main>
 
 <?php get_footer(); ?>

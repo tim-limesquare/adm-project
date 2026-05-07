@@ -110,6 +110,22 @@
         </div>
     </div>
 
+    <div class="slogan-section component"> 
+        <div class="container">
+            <div class="slogan-title">
+                <h2>Autisme & ADHD specifiek</h2>
+            </div>
+            <div class="slogan-content">
+                <ul uk-grid>
+                    <li class="slogan-card uk-width-1-4@m">Begrip voor hoe jij de wereld ervaart</li>
+                    <li class="slogan-card uk-width-1-4@m">Duidelijkheid in een drukke wereld</li>
+                    <li class="slogan-card uk-width-1-4@m">Minder prikkels, meer balans</li>
+                    <li class="slogan-card uk-width-1-4@m">Houvast bij autisme en ADHD</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
 </main>
 
 <?php get_footer(); ?>  

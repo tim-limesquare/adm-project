@@ -547,9 +547,9 @@ footer {
 }
 
 .vision-quote p {
-    font-size: 1.8rem; /* Lekker groot voor impact */
+    font-size: 1.8rem; 
     line-height: 1.5;
-    color: var(--blue-color); /* De diepblauwe kleur uit het logo */
+    color: var(--blue-color); 
     font-style: italic;
     font-weight: 400;
 }
@@ -1191,4 +1191,44 @@ footer {
 /* UIkit iconen kleur correctie in buttons */
 .pdf-button-small span, .pdf-button span {
     flex-shrink: 0;
+}
+.slogan-section {
+    margin-top: 80px;
+    text-align: center;
+    h2 {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--blue-color);
+        margin-bottom: 50px;
+    }
+    ul {
+        list-style: none;
+    }
+    li::before {
+        content: url('../img/check.svg');
+        margin-right: 8px;
+        transform: translateY(6px);
+        display: inline-block;
+    }
+    li {
+        font-weight: 500;
+        color: black;
+        font-size: 17px;
+    }
+}
+.page-id-81 .slogan-section {
+    background-color: white;
+    padding: 80px 0;
+    margin-top: 50px;
+}
+.page-id-83 .slogan-section {
+    background-color: white;
+    padding: 80px 0;
+    margin-top: 20px;
+}
+.page-id-88 .slogan-section {
+    background-color: white;
+    padding: 60px 0 80px;
+    margin: 0;
+    
 }

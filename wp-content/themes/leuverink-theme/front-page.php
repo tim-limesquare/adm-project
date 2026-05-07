@@ -47,29 +47,44 @@
     </div>
 </div>
 
-    <div class="cta-section component">
-        <div class="container">
-            <div class="cta-content">
-                <div class="cta-text">
-                    <?php if (function_exists('get_field')) { $cta_title = get_field('cta_title'); } else { $cta_title = get_post_meta(get_queried_object_id(), 'cta_title', true); } ?>
-                    <h2><?php echo esc_html($cta_title ?: 'Neem contact met ons op voor meer informatie'); ?></h2>
-                </div>
-                <div class="cta-button">
-                    <?php $cta_link = get_field('cta_link') ?: get_post_meta(get_queried_object_id(), 'cta_link', true); ?>
-                    
-                    <a href="<?php echo esc_url($cta_link ?: '/contact'); ?>" class="btn-cta">
-                        Contact opnemen
-                        <div class="chevron-wrapper">
-                            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/chevron-direction-right-white-icon.svg" alt="Chevron" class="chevron-icon white">
-                            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/chevron-direction-right-icon.svg" alt="Chevron" class="chevron-icon black">
-                        </div>
-                    </a>
-                </div>
-                <div class="logo-container">
-                </div>
+<div class=slogan-section component>
+    <div class="container">
+        <div class="slogan-title">
+            <h2>Rust & structuur gericht</h2>
+        </div>
+        <div class="slogan-content">
+            <ul uk-grid>
+                <li class="slogan-card uk-width-1-4@m">Rust in je hoofd, grip op je dag</li>
+                <li class="slogan-card uk-width-1-4@m">Van onrust naar overzicht</li>
+                <li class="slogan-card uk-width-1-4@m">Structuur die werkt voor jou</li>
+                <li class="slogan-card uk-width-1-4@m">Meer rust. Meer overzicht. Meer jezelf</li>
+            </ul>
+        </div>
+    </div>
+</div>
+<div class="cta-section component">
+    <div class="container">
+        <div class="cta-content">
+            <div class="cta-text">
+                <?php if (function_exists('get_field')) { $cta_title = get_field('cta_title'); } else { $cta_title = get_post_meta(get_queried_object_id(), 'cta_title', true); } ?>
+                <h2><?php echo esc_html($cta_title ?: 'Neem contact met ons op voor meer informatie'); ?></h2>
+            </div>
+            <div class="cta-button">
+                <?php $cta_link = get_field('cta_link') ?: get_post_meta(get_queried_object_id(), 'cta_link', true); ?>
+                
+                <a href="<?php echo esc_url($cta_link ?: '/contact'); ?>" class="btn-cta">
+                    Contact opnemen
+                    <div class="chevron-wrapper">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/chevron-direction-right-white-icon.svg" alt="Chevron" class="chevron-icon white">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/chevron-direction-right-icon.svg" alt="Chevron" class="chevron-icon black">
+                    </div>
+                </a>
+            </div>
+            <div class="logo-container">
             </div>
         </div>
     </div>
+</div>
 </main>
 
 <?php get_footer(); ?>
