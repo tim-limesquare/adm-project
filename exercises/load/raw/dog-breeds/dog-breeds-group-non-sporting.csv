@@ -1,0 +1,21 @@
+breed,score,longevity,ailments,purchase_price,grooming,children,size,weight,height,repetition
+Lhasa Apso,3.21,13.92,1.0,350.0,2.0,1.0,small,7.0,27.0,40-80
+Poodle,3.04,11.95,2.0,900.0,2.0,2.0,medium,,41.0,<5
+Bichon Frise,3.03,12.21,0.0,693.0,1.0,1.0,small,,27.0,25-40
+Tibetan Spaniel,3.02,14.42,0.0,1050.0,2.0,1.0,small,5.0,25.0,25-40
+Tibetan Terrier,2.75,12.31,0.0,1140.0,2.0,2.0,small,11.0,39.0,40-80
+Boston Terrier,2.61,10.92,1.0,690.0,2.0,1.0,medium,,,25-40
+Dalmatian,2.57,11.27,2.0,695.0,2.0,1.0,medium,,53.0,15-25
+French Bulldog,1.9,9.0,0.0,1900.0,2.0,1.0,medium,12.0,,40-80
+Chow Chow,1.76,9.01,2.0,515.0,1.0,2.0,medium,,47.0,80-100
+Bulldog,0.99,6.29,5.0,2680.0,2.0,2.0,medium,20.0,,80-100
+American Eskimo Dog,,,0.0,560.0,,,small,,36.0,
+Chinese Shar Pei,,,4.0,840.0,,,medium,24.0,48.0,25-40
+Finnish Spitz,,11.17,0.0,,2.0,1.0,medium,,45.0,25-40
+Hippo,1.0,50.0,0.0,10000.0,3.0,1.0,large,1500.0,150.0,>80
+Keeshond,,12.17,1.0,610.0,,,medium,,44.0,5-15
+LÃ¶wchen,,10.0,0.0,,,,small,,33.0,
+Norwegian Lundehund,,,,,,,small,,34.0,
+Schipperke,,13.0,4.0,658.0,,,small,,29.0,5-15
+Shiba Inu,,7.0,1.0,890.0,,,small,9.0,38.0,
+Xoloitzcuintli,,,,717.0,,,medium,,42.0,

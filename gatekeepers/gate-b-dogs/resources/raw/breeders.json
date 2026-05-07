@@ -1,0 +1,80 @@
+[
+    {
+        "id": 1,
+        "name": "Malcolm Reynolds",
+        "contact": "malcolm@example.com",
+        "distance_from_purchaser": 25
+    },
+    {
+        "id": 2,
+        "name": "Zoe Washburne",
+        "contact": "zoe@example.com",
+        "distance_from_purchaser": 50
+    },
+    {
+        "id": 3,
+        "name": "Hoban Washburne",
+        "contact": "wash@example.com",
+        "distance_from_purchaser": 75
+    },
+    {
+        "id": 4,
+        "name": "Inara Serra",
+        "contact": "inara@example.com",
+        "distance_from_purchaser": 30
+    },
+    {
+        "id": 5,
+        "name": "Jayne Cobb",
+        "contact": "jayne@example.com",
+        "distance_from_purchaser": 45
+    },
+    {
+        "id": 6,
+        "name": "Kaylee Frye",
+        "contact": "kaylee@example.com",
+        "distance_from_purchaser": 60
+    },
+    {
+        "id": 7,
+        "name": "Simon Tam",
+        "contact": "simon@example.com",
+        "distance_from_purchaser": 35
+    },
+    {
+        "id": 8,
+        "name": "River Tam",
+        "contact": "river@example.com",
+        "distance_from_purchaser": 55
+    },
+    {
+        "id": 9,
+        "name": "Shepherd Book",
+        "contact": "book@example.com",
+        "distance_from_purchaser": 40
+    },
+    {
+        "id": 10,
+        "name": "Saffron",
+        "contact": "saffron@example.com",
+        "distance_from_purchaser": 65
+    },
+    {
+        "id": 11,
+        "name": "Badger",
+        "contact": "badger@example.com",
+        "distance_from_purchaser": 70
+    },
+    {
+        "id": 12,
+        "name": "Nandi",
+        "contact": "nandi@example.com",
+        "distance_from_purchaser": 80
+    },
+    {
+        "id": 13,
+        "name": "Jubal Early",
+        "contact": "jubal@example.com",
+        "distance_from_purchaser": 85
+    }
+]

@@ -1,0 +1,26 @@
+breed,score,longevity,ailments,purchase_price,grooming,children,size,weight,height,repetition
+Border Collie,3.64,12.52,2.0,623.0,2.0,3.0,medium,,51.0,<5
+Australian Cattle Dog,3.25,11.67,1.0,530.0,2.0,3.0,medium,,47.0,<5
+Shetland Sheepdog,3.22,12.53,5.0,465.0,1.0,1.0,small,10.15,37.0,<5
+Australian Shepherd,2.91,12.28,2.0,565.0,2.0,2.0,medium,,52.0,25-40
+Briard,2.71,11.17,1.0,650.0,1.0,1.0,large,,62.0,15-25
+Belgian Tervuren,2.57,10.6,2.0,1070.0,2.0,1.0,large,,61.0,5-15
+Bouvier des Flandres,2.47,10.34,1.0,1335.0,2.0,1.0,large,,65.0,15-25
+Pembroke Welsh Corgi,2.45,12.25,9.0,587.0,2.0,1.0,small,12.0,28.0,5-15
+German Shepherd,2.06,9.73,8.0,820.0,2.0,2.0,large,,61.0,<5
+Old English Sheepdog,2.04,11.19,1.0,832.0,1.0,1.0,medium,,56.0,40-80
+Bearded Collie,,12.77,0.0,,1.0,1.0,medium,,53.0,15-25
+Beauceron,,,,967.0,,,large,,65.0,
+Belgian Malinois,,,0.0,1080.0,2.0,1.0,large,,61.0,5-15
+Belgian Sheepdog,,,4.0,,,,large,,61.0,5-15
+Canaan Dog,,14.67,0.0,,2.0,1.0,medium,20.0,55.0,
+Cardigan Welsh Corgi,,12.7,0.0,828.0,,,small,14.0,29.0,5-15
+Collie,,,2.0,650.0,,,large,28.0,61.0,5-15
+Entlebucher Mountain Dog,,,,1167.0,,,medium,,47.0,
+Finnish Lapphund,,7.33,,,1.0,1.0,medium,,47.0,
+Icelandic Sheepdog,,,,,,,medium,,44.0,
+Norwegian Buhund,,12.67,,,,,medium,15.0,44.0,
+Polish Lowland Sheepdog,,10.8,,,2.0,2.0,medium,,47.0,
+Puli,,,0.0,913.0,,,medium,,42.0,15-25
+Pyrenean Shepherd,,,,,,,medium,,46.0,
+Swedish Vallhund,,14.17,,772.0,2.0,1.0,small,,32.0,
