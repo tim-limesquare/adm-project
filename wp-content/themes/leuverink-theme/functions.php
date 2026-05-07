@@ -19,6 +19,8 @@ function leuverink_resources() {
     wp_enqueue_style('uikit-css', 'https://cdn.jsdelivr.net/npm/uikit@3.19.4/dist/css/uikit.min.css');
     // Laad JS voor zoekveld toggle
     wp_enqueue_script('leuverink-search-toggle', get_template_directory_uri() . '/assets/js/search-toggle.js', array(), null, true);
+    // Laad JS voor menu toggle
+    wp_enqueue_script('leuverink-menu-toggle', get_template_directory_uri() . '/assets/js/menu-toggle.js', array(), null, true);
     // Laad UIkit JS
     wp_enqueue_script('uikit-js', 'https://cdn.jsdelivr.net/npm/uikit@3.19.4/dist/js/uikit.min.js', array(), null, true);
     wp_enqueue_script('uikit-icons', 'https://cdn.jsdelivr.net/npm/uikit@3.19.4/dist/js/uikit-icons.min.js', array('uikit-js'), null, true);

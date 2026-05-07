@@ -1,0 +1,14 @@
+:root {
+  --blue-color: #2f2a7e;
+  --orange-color: #de5e45;
+  --background-color: #f7f7f7;
+  --gray-color: rgb(241, 241, 241);
+  --logo-color-gold: #f7b731;
+  --logo-color-white: #ffffff;
+  --logo-color-orange: var(--orange-color);
+
+  --logo-total-size: 100px; 
+  --logo-cell-size: calc(var(--logo-total-size) / 2);
+  --logo-dot-size: 24px; 
+}
+/* ... backup of main.css (truncated) ... */

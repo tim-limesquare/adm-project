@@ -15,7 +15,7 @@
     position: fixed;
     bottom: 24px;
     right: 24px;
-    z-index: 9999;
+    z-index: 100005;
     background-color: #25d366;
     border-radius: 50%;
     width: 56px;
@@ -30,5 +30,17 @@
   .sticky-whatsapp:hover {
     transform: scale(1.1);
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  }
+  @media only screen and (max-width: 480px) {
+    .sticky-whatsapp {
+      width: 44px;
+      height: 44px;
+      bottom: 16px;
+      right: 16px;
+      svg {
+        width: 24px;
+        height: 24px;
+      }
+    }
   }
 </style>
