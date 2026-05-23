@@ -34,4 +34,3 @@ function leuverink_setup() {
     ));
 }
 add_action('after_setup_theme', 'leuverink_setup');
-

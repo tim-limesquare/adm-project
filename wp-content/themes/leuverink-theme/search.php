@@ -2,6 +2,7 @@
 
 <div class="container" style="min-height:60vh;">
     <h1>Zoekresultaten voor: <em><?php echo get_search_query(); ?></em></h1>
+
     <?php if ( have_posts() ) : ?>
         <ul class="search-results">
             <?php while ( have_posts() ) : the_post(); ?>
@@ -10,7 +11,27 @@
                         <strong><?php the_title(); ?></strong>
                     </a>
                     <div class="excerpt">
-                        <?php the_excerpt(); ?>
+                        <?php 
+                        $excerpt = get_the_excerpt(); 
+                        
+                        if ( empty( $excerpt ) && function_exists('get_fields') ) {
+                            $fields = get_fields();
+                            if ( $fields ) {
+                                foreach ( $fields as $field_value ) {
+                                    if ( is_string( $field_value ) && ! empty( $field_value ) ) {
+                                        $excerpt = wp_trim_words( strip_tags( $field_value ), 30, '...' );
+                                        break;
+                                    }
+                                }
+                            }
+                        }
+
+                        if ( ! empty( $excerpt ) ) {
+                            echo '<p>' . wp_kses_post( $excerpt ) . '</p>';
+                        } else {
+                            echo '<p>Bekijk deze pagina voor meer informatie.</p>';
+                        }
+                        ?>
                     </div>
                 </li>
             <?php endwhile; ?>
