@@ -530,7 +530,7 @@ footer {
     background-color: var(--blue-color);
 }
 .over-mij-section.component {
-    padding-bottom: 30px;
+    padding-bottom: 25px;
 }
 .over-mij-content-two {
     background-color: var(--blue-color);
@@ -1280,6 +1280,32 @@ footer {
     .component h3 { font-size: 24px; line-height: 1.25; }
     .component h4 { font-size: 18px; line-height: 1.3; }
     .component p  { font-size: 18px; line-height: 1.6; }
+
+    .cta-content {
+        h2 {
+            font-size: 28px;
+        }
+    }
+
+    .begeleiding-cta-section {
+        .container {
+            max-width: 95%;
+        }
+    }
+
+    .form-holder {
+        h2 {
+            font-size: 22px;
+        }
+    }
+}
+
+@media only screen and (max-width: 1200px) {
+    .usp-section {
+        h3 {
+            font-size: 20px;
+        }
+    }
 }
 
 @media only screen and (max-width: 1023px) {
@@ -1383,6 +1409,24 @@ footer {
     .component h3 { font-size: 22px; line-height: 1.25; }
     .component h4 { font-size: 17px; line-height: 1.3; }
     .component p  { font-size: 16px; line-height: 1.6; }
+
+    .usp-section {
+        h3 {
+            font-size: 18px;
+        }
+    }
+
+    .cta-content {
+        h2 {
+            font-size: 26px;
+        }
+    }
+
+     .form-holder {
+        h2 {
+            font-size: 20px;
+        }
+    }
 }
 
 @media only screen and (max-width: 959px) {
@@ -1392,6 +1436,32 @@ footer {
         }
         
     }
+    .usp-item {
+        border-right: 2px solid rgba(196, 196, 196, 0.5);
+        border-bottom: 2px solid rgba(196, 196, 196, 0.5);
+    }
+    .usp-item:nth-child(2n) {
+        border-right: none;
+    }
+    .usp-item:nth-last-child(-n+2) {
+        border-bottom: none;
+    }
+   
+    .cta-content {
+        h2 {
+            font-size: 26px;
+        }
+        .logo-container {
+            display: none;
+        }
+    }
+
+    .begeleiding-cta-section {
+        .cta-button {
+           margin-left: 198px;
+        }
+    }
+    
 }
 
 @media only screen and (max-width: 767px) {
@@ -1424,6 +1494,128 @@ footer {
     .component h3 { font-size: 20px; line-height: 1.2; }
     .component h4 { font-size: 16px; line-height: 1.25; }
     .component p  { font-size: 14px; line-height: 1.6; }
+    .usp-section {
+        h3 {
+            font-size: 17px;
+        }
+    }
+
+    .cta-content {
+        h2 {
+            font-size: 24px;
+        }
+        .cta-text {
+            padding: 0 20px;
+        }
+    }
+    
+    .begeleiding-cta-section {
+        ::before {
+            display: none;
+        }
+        
+        .text-holder {
+            padding-left: 0;
+            margin: 0 auto;
+            text-align: center;
+            h2 {
+                font-size: 26px;
+            }
+            max-width: 80%;
+        }
+        .cta-button {
+            margin: 0 auto;
+            a { 
+                padding: 10px 20px;
+            }
+        }
+        .container {
+            max-width: 75%;
+            padding-right: 0;
+            
+        }
+    }
+
+   .timeline-container {
+        flex-direction: column;
+        margin-top: 40px;
+        gap: 60px; /* Iets meer ruimte voor de verticale lijn */
+    }
+
+    .timeline-item {
+        max-width: 100%;
+        margin: 0 auto;
+        position: relative;
+    }
+
+    .timeline-item h3 {
+        min-height: auto;
+        margin-bottom: 10px;
+    }
+
+    /* Verberg de horizontale lijn */
+    .step-line {
+        display: none;
+    }
+
+    /* Verticale stippellijn tussen de nummers */
+    .step-number {
+        position: relative;
+        margin-bottom: 20px;
+    }
+
+    .timeline-item:not(:last-child) .step-number::after {
+        content: '';
+        position: absolute;
+        top: 141px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 2px;
+        height: 60px; /* Lengte van de lijn tussen de stappen */
+        background: repeating-linear-gradient(to bottom, var(--orange-color) 0, var(--orange-color) 5px, transparent 5px, transparent 10px);
+        z-index: -1;
+    }
+    
+    .vision-quote p {
+        font-size: 16px !important;
+    }
+    .vision-quote::before {
+        top: -48px;
+        font-size: 70px;
+    }
+
+     .form-holder {
+        padding: 40px 20px;
+        h2 {
+            font-size: 22px;
+        }
+    }
+}
+
+@media only screen and (max-width: 639px) {
+    .usp-item {
+        border-right: none !important;
+        border-bottom: 2px solid rgba(196, 196, 196, 0.5) !important;
+    }
+
+    .usp-item:last-child {
+        border-bottom: none !important;
+    }
+    .footer-logos {
+        padding: 24px 12px !important;
+    }
+    .kpz-logo {
+        width: auto !important;
+        max-width: 260px !important;
+        height: auto !important;
+        margin: 0 auto !important;
+        display: block !important;
+    }
+    .kpz-logo img {
+        width: 100% !important;
+        height: auto !important;
+        display: block !important;
+    }
 }
 @media only screen and (max-width: 400px) {
     .hero-text {
@@ -1437,5 +1629,28 @@ footer {
     .hero-image img {
         padding: 0;
         max-height: 350px;
+    }
+
+    .cta-content {
+        h2 {
+            font-size: 22px;
+        }
+    }
+    .begeleiding-hero {
+        /* Reduce hero height and nudge background to the left for small screens */
+        min-height: 45vh;
+        background-position: 42% center;
+        padding: 30px 12px;
+    }
+    .begeleiding-hero h1 {
+        font-size: 32px;
+    }
+
+    .timeline-item:not(:last-child) .step-number::after {
+        display: none !important;
+    }
+
+    .timeline-container {
+        gap: 30px;
     }
 }

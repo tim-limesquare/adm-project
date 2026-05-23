@@ -14,6 +14,7 @@
                         <?php 
                         $excerpt = get_the_excerpt(); 
                         
+                        // Check in ACF velden voor een samenvatting als de standaard excerpt leeg is
                         if ( empty( $excerpt ) && function_exists('get_fields') ) {
                             $fields = get_fields();
                             if ( $fields ) {
@@ -26,6 +27,7 @@
                             }
                         }
 
+                        // Toon de samenvatting of een standaard tekst
                         if ( ! empty( $excerpt ) ) {
                             echo '<p>' . wp_kses_post( $excerpt ) . '</p>';
                         } else {
