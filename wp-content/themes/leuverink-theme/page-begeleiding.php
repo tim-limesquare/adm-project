@@ -2,15 +2,12 @@
 
 <main>
     <?php 
-        // ID van de huidige pagina ophalen
         $pid = get_queried_object_id();
 
-        // Hero Data
         $hero_bg = function_exists('get_field') ? get_field('begeleiding_hero_bg') : get_post_meta($pid, 'begeleiding_hero_bg', true);
         $hero_title = function_exists('get_field') ? get_field('begeleiding_hero_title') : get_post_meta($pid, 'begeleiding_hero_title', true); 
         $hero_text = function_exists('get_field') ? get_field('begeleiding_hero_text') : get_post_meta($pid, 'begeleiding_hero_text', true);
-        
-        // Fallback voor achtergrondafbeelding
+
         $hero_bg_url = $hero_bg ? (is_array($hero_bg) ? $hero_bg['url'] : $hero_bg) : get_template_directory_uri() . '/assets/img/bessi-tree-838667_1920.webp';
     ?>
 

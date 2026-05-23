@@ -3,10 +3,8 @@ document.addEventListener('DOMContentLoaded', function() {
     const searchField = searchForm.querySelector('.search-field');
     const searchButton = searchForm.querySelector('.search-submit');
 
-    // Start hidden
     searchField.style.display = 'none';
 
-    // Toggle on button click
     searchButton.addEventListener('click', function(e) {
         if (searchField.style.display === 'none') {
             e.preventDefault();
@@ -16,10 +14,8 @@ document.addEventListener('DOMContentLoaded', function() {
             e.preventDefault();
             searchField.focus();
         }
-        // else: allow submit
     });
 
-    // Hide on click outside
     document.addEventListener('mousedown', function(e) {
         if (!searchForm.contains(e.target)) {
             searchField.style.display = 'none';

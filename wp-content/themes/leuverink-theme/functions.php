@@ -1,5 +1,4 @@
 <?php
-// Voeg chevron toe aan menu-items met sub-items
 add_filter('nav_menu_item_title', function($title, $item, $args, $depth) {
     if (in_array('menu-item-has-children', $item->classes) && $depth === 0 && isset($args->theme_location) && $args->theme_location === 'primary') {
         $chevron = '<img class="chevron-icon" src="' . get_template_directory_uri() . '/assets/img/chevron_black.svg" alt="submenu">';
@@ -8,10 +7,8 @@ add_filter('nav_menu_item_title', function($title, $item, $args, $depth) {
     return $title;
 }, 10, 4);
 
-// Custom walker voor chevron submenu
 require_once get_template_directory() . '/inc/walker-chevron.php';
 
-// 1. Zorg dat je CSS en JS wordt ingeladen
 function leuverink_resources() {
     wp_enqueue_style('leuverink-main', get_template_directory_uri() . '/assets/css/main.css');
     wp_enqueue_style('uikit-css', 'https://cdn.jsdelivr.net/npm/uikit@3.19.4/dist/css/uikit.min.css');
@@ -22,7 +19,6 @@ function leuverink_resources() {
 }
 add_action('wp_enqueue_scripts', 'leuverink_resources');
 
-// 2. Registreer het navigatiemenu
 function leuverink_setup() {
     register_nav_menus(array(
         'primary' => __('Primary Menu'),
@@ -30,7 +26,6 @@ function leuverink_setup() {
 }
 add_action('after_setup_theme', 'leuverink_setup');
 
-// 3. Zorg dat pagina's worden meegenomen in de zoekresultaten
 function leuverink_include_pages_in_search( $query ) {
     if ( ! is_admin() && $query->is_main_query() && $query->is_search() ) {
         $query->set( 'post_type', array( 'post', 'page' ) );
@@ -38,7 +33,6 @@ function leuverink_include_pages_in_search( $query ) {
 }
 add_action( 'pre_get_posts', 'leuverink_include_pages_in_search' );
 
-// 4. ACF Velden doorzoekbaar maken
 function leuverink_search_join( $join ) {
     global $wpdb;
     if ( is_search() && !is_admin() ) {
@@ -69,16 +63,12 @@ function leuverink_search_distinct( $where ) {
 }
 add_filter('posts_distinct', 'leuverink_search_distinct');
 
-// 5. HARDCODED content oplossing: Koppel zoekwoorden aan specifieke pagina ID's
 function leuverink_hardcoded_search_mapping( $posts, $query ) {
     if ( ! is_admin() && $query->is_main_query() && $query->is_search() ) {
         $search_term = strtolower( $query->query_vars['s'] );
 
-        // --- UITGEBREID WOORDENBOEK ---
         // Map keywords (of fragments) naar pagina-slugs of -IDs.
-        // Use slugs where possible so we don't need to hardcode numeric IDs.
         $hardcoded_map = array(
-            // Begeleiding page (use slug 'begeleiding')
             'activiteiten' => 'begeleiding',
             'activiteit'   => 'begeleiding',
             'planbord'     => 'begeleiding',
@@ -92,17 +82,11 @@ function leuverink_hardcoded_search_mapping( $posts, $query ) {
             'vrachtauto'   => 'begeleiding',
             'bowling'      => 'begeleiding',
             'film'         => 'begeleiding',
-
-            // Klacht / klachten
             'klacht'       => 'zorgportaal',
             'klachten'     => 'zorgportaal',
             'klachtenportaal' => 'zorgportaal',
-
-            // Over mij / persoonlijke info
             'over mij'     => 'over-mij',
             'persoonlijk'  => 'over-mij',
-
-            // Algemeen
             'begeleiding'  => 'begeleiding',
             'hoe werk ik'  => 'begeleiding',
             'lees meer'    => 'begeleiding',
@@ -114,12 +98,10 @@ function leuverink_hardcoded_search_mapping( $posts, $query ) {
                 if ( is_numeric( $page_ref ) ) {
                     $page_id = intval( $page_ref );
                 } else {
-                    // try by slug first
                     $page = get_page_by_path( $page_ref );
                     if ( $page ) {
                         $page_id = $page->ID;
                     } else {
-                        // try by title as fallback
                         $page = get_page_by_title( ucwords( str_replace( '-', ' ', $page_ref ) ) );
                         if ( $page ) {
                             $page_id = $page->ID;

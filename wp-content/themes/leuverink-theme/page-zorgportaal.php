@@ -18,8 +18,6 @@
                     <p>Wilt of kunt u de klacht niet bespreekbaar maken met ons, of wenst u onafhankelijke ondersteuning hierbij, dan kunt contact opnemen met Klachtenportaal Zorg. Klachtenportaal Zorg is een externe organisatie waar we zijn aangesloten om onvrede en klachten over onze zorg te helpen oplossen.</p>
                     <p>Heeft u uw klacht of onvrede opgestuurd, dan beoordeelt Klachtenportaal Zorg of deze voldoet aan de voorwaarden deze in behandeling te nemen en welke procedure erbij past.</p>
                     <p>Wilt u advies over hoe u om kunt gaan met een situatie waar u ontevreden over bent? Ook dan kunt u contact opnemen met Klachtenportaal Zorg. U start dan nog geen procedure op.</p>
-                    
-                    <!-- Flyer button bij de intro -->
                     <a href="http://roblocal.local/wp-content/uploads/2026/04/2026-Flyer-Wkkgz-KPZ.pdf" target="_blank" class="pdf-button main-btn">
                         <span uk-icon="icon: download"></span> 2026 Flyer Wkkgz
                     </a>
@@ -85,7 +83,7 @@
                     </div>
                 </div>
 
-                <!-- Algemene Documenten Onderaan -->
+                <!-- Algemene Documenten -->
                 <div class="algemene-documenten">
                     <h2 class="klachten-heading">Algemene documenten</h2>
                     <div class="document-buttons-row">
