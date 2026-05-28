@@ -12,9 +12,9 @@
 
 ## Student Info
 
-**Name:** `<insert here>`
-**Class:** `<insert here>`
-**Teacher:** `<insert here>`
+**Name:** `Tim Veldhuis`
+**Class:** `Herkanser`
+**Teacher:** `Melanie Bonnes`
 
 ---
 
@@ -31,7 +31,12 @@ Describe what you added to `sources.yml` to register the `breeds` table.
 **What you added (paste relevant section of sources.yml):**
 
 ```yaml
-<insert here>
+- name: raw
+    database: dogs
+    schema: main
+    tables:
+      - name: breeds
+        description: "Raw table with information about dog breeds"
 ```
 
 ---
@@ -43,15 +48,47 @@ Describe what you added to `sources.yml` to register the `breeds` table.
 Paste your completed staging model below:
 
 ```sql
-<insert SQL here>
+WITH raw_breeds as (
+    SELECT 
+        breed, 
+        "group" as breed_group, 
+        "size" as breed_size, 
+        "weight" as breed_weight, 
+        height, 
+        longevity as lifespan_years, 
+        purchase_price
+    FROM {{source('raw', 'breeds')}}
+)
+
+SELECT 
+    lower(breed) as breed_name,
+    lower(breed_group) as breed_group,
+    lower(breed_size) as size_category,
+    cast(nullif(breed_weight, 'NA') as float) as weight_kg,
+    cast(nullif(height, 'NA') as float) as height_cm,
+    cast(nullif(lifespan_years, 'NA') as float) as lifespan_years,
+    cast(nullif(purchase_price, 'NA') as float) as purchase_price
+FROM raw_breeds
 ```
 
 **Explain your key decisions (in your own words):**
 
 * What columns did you rename or standardise, and why?
-* Were any columns removed or cast to a different type? Why?
+```
+Ik heb ervoor gekozen om group, size en weight een breed_ prefix te geven omdat dit allemaal woorden zijn die door SQL worden gebruikt, zo voorkom ik fouten in toekomstige queries.
 
-`<insert explanation here>`
+breed is ook breed_name geworden om overeen te komen met de naamgeving van steve
+
+Als laatst heb ik ook de strings lowercased gemaakt zodat dit makkelijker te verwerken is later.
+```
+* Were any columns removed or cast to a different type? Why?
+```
+ Alle getal like kolommen heb ik gecast naar een float, in csv is dit als tekst erin gezet maar we hebben numerieke waarden nodig voor latere analyse/verwerking. En als de waarde NA is moet er 100% een null waarde in de database komen.
+
+ Ik heb score, ailments, grooming, children en repetition verwijderd omdat deze niet nodig zijn voor de belangrijkste gegevens van een ras. Hierdoor hou je focus op de tabellen die je later nodig zal hebben en kan je onnodige tabellen weglaten.
+```
+
+
 
 ---
 
@@ -60,42 +97,86 @@ Paste your completed staging model below:
 **Paste the relevant section of `schema.yml` covering `stg_dogs`:**
 
 ```yaml
-<insert here>
+- name: stg_breeds
+    description: "Staging model voor hondenrassen"
+    docs:
+      node_color: "maroon"
+    columns:
+      - name: breed_name
+        description: "De naam van het hondenras (lowercase)."
+        data_type: "STRING"
+        tests:
+          - unique:
+              config:
+                severity: error
+          - not_null:
+              config:
+                severity: error
+
+      - name: size_category
+        description: "De grootte categorie van het ras (small, medium, large)."
+        data_type: "STRING"
+        tests:
+          - accepted_values:
+              values: ['small', 'medium', 'large']
+              config:
+                severity: warn
+      - name: weight_kg
+        description: "Gemiddeld gewicht van het ras in kilogram."
+        data_type: "FLOAT"
+
+      - name: height_cm
+        description: "Gemiddelde hoogte van het ras in centimeters."
+        data_type: "FLOAT"
+
+      - name: lifespan_years
+        description: "Gemiddelde levensverwachting in jaren."
+        data_type: "FLOAT"
+
+      - name: purchase_price
+        description: "Gemiddelde aanschafprijs van een puppy."
+        data_type: "FLOAT"
+
 ```
 
 **Test severity choice:**
 
 Which test did you configure with an explicit severity (`error` or `warn`)?
 
-`<insert test name here>`
+`accepted_values op size_category en unique en not_null op breed_name`
 
 **Why did you choose that severity for that test?**
 
-`<insert explanation here>`
+`Ik heb bij size_category ervoor gekozen om de accepted_values op warn te zetten omdat het de database nog wel juist laat werken, de data die erin staat kan alleen foutief zijn daarom is het een warning. Voor breed_name is het wel belangrijk dat de naam uniek is en niet null is. Deze zijn belangrijk voor de werking van de database.`
 
 **What kind of data issue does it represent?**
 
-`<insert explanation here>`
+`Inaccurate data voor accepted_values en incomplete data / Duplicate data voor breed_name`
 
 ---
 
 ## 1.4 — Custom SQL Test
 
-**File created:** `tests/<insert filename here>.sql`
+**File created:** `tests/tst.realistic_weight.sql`
 
 **Paste your custom test SQL:**
 
 ```sql
-<insert SQL here>
+{{ config(severity='warn') }}
+
+SELECT *
+FROM {{ ref('stg_breeds') }}
+WHERE weight_kg < 1 
+   OR weight_kg > 100
 ```
 
 **Which rule from `data_dictionary.md` does this test validate?**
 
-`<insert here>`
+`De regel bij kolom weight, die zegt dat het tussen 1 en 100 moet zijn`
 
 **What does a returned row mean (i.e. what counts as invalid)?**
 
-`<insert here>`
+`Een returned row betekent dat er een record in de tabel staat met een waarde die onrealistisch is, lager dan 1 of hoger dan 100. Dit is een foutmelding.`
 
 ---
 
@@ -103,11 +184,45 @@ Which test did you configure with an explicit severity (`error` or `warn`)?
 
 Did any tests fail or warn when you ran `dbt test`?
 
-`<insert: yes / no>`
+`yes`
 
 **If yes — what failed, and what did you decide to do about it?**
 
-`<insert decision and reasoning here>`
+`Hieronder zie je de eerste errors die ik heb gekregen. Dit zijn typfouten die makkelijk op te lossen zijn. breeders_name moet breeder_name worden. Ook heb ik een fout in mijn test, ik probeer te casten naar een float maar de csv bevat kommagetallen. We moeten , eerst vervangen naar .`
+
+`Hierna heb ik ook nog andere foutmeldingen gekregen wat fouten in de code waren. Ik heb mijn numerieke waarden eerst naar varchar gecast en daarna naar komma getallen. Ook heb ik accepted_values naar arguments gezet omdat ik een deprecated melding kreeg.`
+```
+Failure in test not_null_stg_breeders_breeders_name (models/staging/schema.yml)
+11:48:09    Runtime Error in test not_null_stg_breeders_breeders_name (models/staging/schema.yml)
+  Binder Error: Referenced column "breeders_name" not found in FROM clause!
+  Candidate bindings: "breeder_name", "breeder_email", "breeder_id", "distance_from_purchaser"
+  
+  LINE 19: where breeders_name is null
+                 ^
+11:48:09  
+11:48:09    compiled code at target/compiled/dogs/models/staging/schema.yml/not_null_stg_breeders_breeders_name.sql
+11:48:09  
+11:48:09  Failure in test tst_realistic_weight (tests/tst_realistic_weight.sql)
+11:48:09    Runtime Error in test tst_realistic_weight (tests/tst_realistic_weight.sql)
+  Conversion Error: Could not convert string '10,15' to FLOAT
+11:48:09  
+11:48:09    compiled code at target/compiled/dogs/tests/tst_realistic_weight.sql
+11:48:09  
+11:48:09  Failure in test unique_stg_breeders_breeders_name (models/staging/schema.yml)
+11:48:09    Runtime Error in test unique_stg_breeders_breeders_name (models/staging/schema.yml)
+  Binder Error: Referenced column "breeders_name" not found in FROM clause!
+  Candidate bindings: "breeder_name", "breeder_email", "breeder_id", "distance_from_purchaser"
+  
+  LINE 20: where breeders_name is not null
+                 ^
+11:48:09  
+11:48:09    compiled code at target/compiled/dogs/models/staging/schema.yml/unique_stg_breeders_breeders_name.sql
+11:48:09  
+11:48:09  Done. PASS=1 WARN=0 ERROR=3 SKIP=0 NO-OP=0 TOTAL=4
+```
+
+`Hierna zijn al mijn test geslaagd behalve 1 warning bij realistic_weight. De warning is  Warning in test tst_realistic_weight (tests/tst_realistic_weight.sql)
+12:10:43  Got 1 result, configured to warn if != 0 Dit zou ik moeten oplossen door de waarde in de database op te zoeken die hoger of lager is dan 1/100.`
 
 ---
 
@@ -115,7 +230,7 @@ Did any tests fail or warn when you ran `dbt test`?
 
 **Screenshot — dbt docs showing stg_dogs model, tests visible, and lineage from source → staging:**
 
-![screenshot]
+![alt text](image-15.png)
 
 ---
 
@@ -123,7 +238,7 @@ Did any tests fail or warn when you ran `dbt test`?
 
 **Screenshot — terminal output of `dbt run` succeeding:**
 
-![screenshot]
+![alt text](image-16.png)
 
 ---
 
@@ -137,11 +252,11 @@ Did any tests fail or warn when you ran `dbt test`?
 
 **Your analytical question:**
 
-`<insert here>`
+`Wanneer is een inschrijving per opleiding vroeg/ tijdig/normaal of laat?`
 
 **Justification — why is this question aligned with the user story?**
 
-`<insert here>`
+`Met deze vraag kunnen we een logische analyse maken over de verdeling van wanneer studenten zich inschrijven. Hierdoor wordt het duidelijk wanneer studenten zich te laat inschrijven wat leidt tot een overschot`
 
 ---
 
@@ -149,15 +264,15 @@ Did any tests fail or warn when you ran `dbt test`?
 
 **Staging models required:**
 
-`<insert here>`
+`stg_student_enrolments en stg_programmes`
 
 **Join key used to combine them:**
 
-`<insert here>`
+`programme_code`
 
 **Base fields carried forward:**
 
-`<insert here>`
+`student_id, enrolment_date, start_date, programme_code, enrolment_status, programme_name, credits`
 
 ---
 
@@ -167,14 +282,14 @@ For each added field, complete the table below:
 
 | Field name            | Type (Calculated / Categorical) | How it is derived or defined                                 | Why it is needed  |
 | --------------------- | ------------------------------- | ------------------------------------------------------------ | ----------------- |
-| `days_before_start` | Calculated                      | `start_date - enrolment_date`                              | `<insert here>` |
-| `enrolment_period`  | Categorical                     | early / on_time / late — derived from `days_before_start` | `<insert here>` |
+| `days_before_start` | Calculated                      | `start_date - enrolment_date`                              | `Dit veld is nodig omdat we hiermee kunnen meten of een student vroeg, op tijd of te laat is` |
+| `enrolment_period`  | Categorical                     | early / on_time / late — derived from `days_before_start` | `Dit veld is nodig zodat de coordinator een filter heeft in het dashboard.` |
 
 Add any additional fields you chose to include:
 
 | Field name   | Type         | How derived  | Why needed   |
 | ------------ | ------------ | ------------ | ------------ |
-| `<insert>` | `<insert>` | `<insert>` | `<insert>` |
+| `is_active_enrolment` | `Categorical` | `CASE WHEN enrolment_status = 'active' THEN 1 ELSE 0 END` | `Hiermee kunnen we actieve inschrijvingen scheiden van geannuleerde inschrijvingen` |
 
 ---
 
@@ -182,7 +297,7 @@ Add any additional fields you chose to include:
 
 **Screenshot of your `int_enrolments` DBML diagram (from dbdiagram.io or VS Code extension):**
 
-![screenshot]
+![alt text](image-17.png)
 
 ---
 
@@ -192,4 +307,4 @@ Add any additional fields you chose to include:
 
 **Screenshot — `dbt run` succeeding with `int_enrolments` built:**
 
-![screenshot]
+![alt text](image-18.png)

@@ -9,4 +9,9 @@ sources:
         description: "Table loaded directly from source containing information about dog breeders."
       - name: breeders_dogs
         description: "Table loaded directly from source containing information about the dogs the breeders have."
-        
+  - name: raw
+    database: dogs
+    schema: main
+    tables:
+      - name: breeds
+        description: "Raw table with information about dog breeds"

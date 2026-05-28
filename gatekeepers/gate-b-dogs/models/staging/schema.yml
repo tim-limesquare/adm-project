@@ -7,7 +7,7 @@ models:
     docs:
       node_color: "maroon"  # You can use color names or hex codes
     columns:
-      - name: breeders_name
+      - name: breeder_name
         description: "Name of the breeder"
         data_type: "STRING"
         tests:
@@ -17,7 +17,7 @@ models:
           - not_null:
               config:
                 severity: warn
-      - name: email
+      - name: breeder_email
         description: "Email contact of the breeder"
         data_type: "STRING"
       - name: distance_from_purchaser
@@ -37,3 +37,43 @@ models:
       - name: dob
         description: "Date of birth of the dog"
         data_type: "DATE"
+  - name: stg_breeds
+    description: "Staging model voor hondenrassen"
+    docs:
+      node_color: "maroon"
+    columns:
+      - name: breed_name
+        description: "De naam van het hondenras (lowercase)."
+        data_type: "STRING"
+        tests:
+          - unique:
+              config:
+                severity: error
+          - not_null:
+              config:
+                severity: error
+
+      - name: size_category
+        description: "De grootte categorie van het ras (small, medium, large)."
+        data_type: "STRING"
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['small', 'medium', 'large']
+              config:
+                severity: warn
+      - name: weight_kg
+        description: "Gemiddeld gewicht van het ras in kilogram."
+        data_type: "FLOAT"
+
+      - name: height_cm
+        description: "Gemiddelde hoogte van het ras in centimeters."
+        data_type: "FLOAT"
+
+      - name: lifespan_years
+        description: "Gemiddelde levensverwachting in jaren."
+        data_type: "FLOAT"
+
+      - name: purchase_price
+        description: "Gemiddelde aanschafprijs van een puppy."
+        data_type: "FLOAT"
