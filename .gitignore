@@ -30,3 +30,4 @@ venv/
 target/
 dbt_packages/
 logs/
+gatekeepers/gate-a-stackexchange/stackexchange.db
