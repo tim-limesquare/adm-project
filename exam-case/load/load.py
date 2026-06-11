@@ -5,7 +5,7 @@ import pandas as pd
 import re
 
 DB_PATH = 'f1.duckdb'
-RAW_DIR = '/raw'
+RAW_DIR = 'raw'
 
 def load_data():
     connection = duckdb.connect(DB_PATH)
@@ -34,13 +34,47 @@ def load_data():
 
                     read_function = "read_csv_auto" if file.endswith('.csv') else "read_json_auto"
 
-                    query = f"""
-                        SELECT *, 
-                               '{file_date}' as file_date, 
-                               '{file_location}' as file_location,
-                               '{file_session}' as file_session
-                        FROM {read_function}('{file_path}')
-                    """
+                    # For laps and weather CSV files, exclude the unnamed column
+                    # De functionaliteit om bij weather en laps de 1e kolom te exluderen heb ik met behulp van GithubCopilot (Microsoft, 2026), ik weet niet welk model. Met als prompt:
+                    # Bij de raw data hebben alle laps.csv en weather.csv bij de eerste kolom een unnamed kolom. Deze moet genegeerd worden want hier staat onrelevante data in, gewoon de row van de csv. Deze moet dus niet in de database komen
+                    # origineel was de query dit:
+                    # query = f"""
+                    #             SELECT *, 
+                    #                    '{file_date}' as file_date, 
+                    #                    '{file_location}' as file_location,
+                    #                    '{file_session}' as file_session
+                    #             FROM {read_function}('{file_path}')
+                    #         """
+
+                    if file.endswith('.csv') and cat in ['laps', 'weather']:
+                        temp_result = connection.execute(f"SELECT * FROM {read_function}('{file_path}') LIMIT 0").description
+                        all_cols = [col[0] for col in temp_result]
+                        unnamed_cols = [col for col in all_cols if col.startswith('column') and col[6:].isdigit()]
+                        if unnamed_cols:
+                            exclude_clause = ', '.join(unnamed_cols)
+                            query = f"""
+                                SELECT * EXCLUDE ({exclude_clause}), 
+                                       '{file_date}' as file_date, 
+                                       '{file_location}' as file_location,
+                                       '{file_session}' as file_session
+                                FROM {read_function}('{file_path}')
+                            """
+                        else:
+                            query = f"""
+                                SELECT *, 
+                                       '{file_date}' as file_date, 
+                                       '{file_location}' as file_location,
+                                       '{file_session}' as file_session
+                                FROM {read_function}('{file_path}')
+                            """
+                    else:
+                        query = f"""
+                            SELECT *, 
+                                   '{file_date}' as file_date, 
+                                   '{file_location}' as file_location,
+                                   '{file_session}' as file_session
+                            FROM {read_function}('{file_path}')
+                        """
 
                     if first_file:
                         connection.execute(f"CREATE TABLE {table_name} AS {query}")
