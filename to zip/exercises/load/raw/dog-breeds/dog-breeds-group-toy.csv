@@ -1,0 +1,20 @@
+breed,score,longevity,ailments,purchase_price,grooming,children,size,weight,height,repetition
+Papillon,3.26,13.0,5.0,740.0,2.0,2.0,small,,24.0,<5
+Affenpinscher,3.2,11.42,0.0,510.0,2.0,2.0,small,,26.0,15-25
+Chihuahua,3.15,16.5,1.0,588.0,2.0,3.0,small,2.0,13.0,40-80
+Maltese,2.93,12.25,1.0,650.0,1.0,3.0,small,2.0,23.0,40-80
+Pomeranian,2.93,9.67,1.0,670.0,2.0,2.0,small,2.0,,5-15
+Shih Tzu,2.93,13.2,1.0,583.0,1.0,1.0,small,6.0,25.0,80-100
+Yorkshire Terrier,2.85,12.6,4.0,1057.0,1.0,3.0,small,2.0,,15-25
+Brussels Griffon,2.8,12.0,0.0,833.0,2.0,3.0,small,4.0,,40-80
+Pug,2.72,11.0,1.0,469.0,2.0,1.0,medium,7.0,41.0,40-80
+English Toy Spaniel,2.59,10.1,0.0,925.0,2.0,2.0,small,5.0,25.0,25-40
+Cavalier King Charles Spaniel,2.57,11.29,2.0,1017.0,2.0,1.0,small,7.0,32.0,25-40
+Italian Greyhound,2.49,10.02,0.0,800.0,2.0,3.0,small,,36.0,40-80
+Pekingese,2.05,11.56,1.0,885.0,1.0,2.0,small,6.0,,80-100
+Chinese Crested,,10.08,,538.0,,,small,,30.0,40-80
+Havanese,,10.25,0.0,830.0,,,small,,25.0,
+Japanese Chin,,9.25,0.0,513.0,,,small,,24.0,40-80
+Miniature Pinscher,,,0.0,535.0,,,small,,29.0,15-25
+Silky Terrier,,14.25,0.0,448.0,,,small,5.0,24.0,15-25
+Toy Fox Terrier,,,,460.0,,,small,,25.0,

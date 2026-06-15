@@ -1,0 +1,28 @@
+breed,score,longevity,ailments,purchase_price,grooming,children,size,weight,height,repetition
+Siberian Husky,3.22,12.58,0.0,650.0,3.0,1.0,medium,22.0,55.0,25-40
+Samoyed,2.8,12.44,1.0,1162.0,2.0,1.0,medium,,54.0,15-25
+Doberman Pinscher,2.59,10.33,4.0,790.0,2.0,2.0,large,,66.0,<5
+Giant Schnauzer,2.38,10.0,1.0,810.0,1.0,2.0,large,35.0,65.0,15-25
+Rottweiler,2.24,9.11,3.0,1118.0,2.0,2.0,large,,62.0,<5
+Newfoundland,2.07,9.32,2.0,1178.0,2.0,1.0,large,57.0,69.0,15-25
+Akita,1.95,10.16,1.0,1202.0,2.0,3.0,large,,66.0,25-40
+Bernese Mountain Dog,1.85,7.56,4.0,1320.0,2.0,1.0,large,,64.0,5-15
+Boxer,1.83,8.81,4.0,700.0,2.0,1.0,medium,,59.0,25-40
+Alaskan Malamute,1.82,10.67,2.0,1210.0,1.0,2.0,large,36.0,61.0,25-40
+Bullmastiff,1.64,7.57,2.0,980.0,2.0,1.0,large,52.0,65.0,40-80
+Mastiff,1.57,6.5,2.0,900.0,2.0,1.0,large,79.0,76.0,80-100
+Great Dane,1.53,6.96,4.0,1040.0,2.0,1.0,large,,76.0,25-40
+Saint Bernard,1.42,7.78,3.0,875.0,1.0,1.0,large,70.0,67.0,40-80
+Anatolian Shepherd Dog,,10.75,,,2.0,2.0,large,52.0,71.0,
+Black Russian Terrier,,,0.0,2833.0,,,large,,71.0,
+Cane Corso,,,,1070.0,,,large,,64.0,
+German Pinscher,,11.42,,1500.0,,,medium,,47.0,
+Great Pyrenees,,10.0,1.0,503.0,,,large,,72.0,40-80
+Greater Swiss Mountain Dog,,6.8,1.0,1605.0,,,large,,66.0,
+Komondor,,9.17,1.0,656.0,,,large,45.0,70.0,
+Kuvasz,,,1.0,,,,large,42.0,71.0,25-40
+Leonberger,,6.98,,1480.0,2.0,1.0,large,,72.0,
+Neapolitan Mastiff,,,1.0,1760.0,2.0,1.0,large,59.0,70.0,
+Portuguese Water Dog,,11.42,0.0,,,,medium,22.0,51.0,
+Standard Schnauzer,,,1.0,855.0,,,medium,,47.0,5-15
+Tibetan Mastiff,,11.92,,3460.0,2.0,1.0,large,,64.0,

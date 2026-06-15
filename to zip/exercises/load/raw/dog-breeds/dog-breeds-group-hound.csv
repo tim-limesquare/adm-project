@@ -1,0 +1,27 @@
+breed,score,longevity,ailments,purchase_price,grooming,children,size,weight,height,repetition
+Dachshund,3.19,12.63,2.0,423.0,2.0,3.0,small,11.0,,25-40
+Whippet,3.11,12.87,0.0,915.0,2.0,2.0,medium,,51.0,25-40
+Pharaoh Hound,2.81,11.83,0.0,913.0,2.0,2.0,medium,,58.0,15-25
+Beagle,2.79,12.3,1.0,288.0,1.0,1.0,small,,36.0,80-100
+Basset Hound,2.54,11.43,2.0,490.0,2.0,1.0,small,,36.0,80-100
+Basenji,2.51,13.58,3.0,940.0,2.0,2.0,medium,10.0,42.0,80-100
+Saluki,2.41,12.0,0.0,1525.0,1.0,1.0,medium,,58.0,25-40
+Greyhound,2.29,9.36,1.0,1175.0,2.0,1.0,large,29.0,,25-40
+Afghan Hound,2.08,11.92,0.0,890.0,1.0,1.0,large,25.0,66.0,80-100
+Rhodesian Ridgeback,1.91,9.1,2.0,995.0,2.0,2.0,large,35.0,65.0,25-40
+Borzoi,1.89,9.08,0.0,675.0,1.0,2.0,large,37.0,71.0,80-100
+Bloodhound,1.66,6.75,2.0,608.0,2.0,2.0,large,39.0,64.0,80-100
+Irish Wolfhound,1.66,6.94,3.0,1333.0,2.0,1.0,large,,81.0,25-40
+American English Coonhound,,11.5,,283.0,,,large,,62.0,
+American Foxhound,,,,757.0,,,medium,,58.0,25-40
+Black and Tan Coonhound,,,0.0,325.0,,,large,,64.0,25-40
+Bluetick Coonhound,,,0.0,370.0,,,large,28.0,61.0,
+English Foxhound,,,0.0,,,,large,,61.0,25-40
+Harrier,,,0.0,,,,medium,,51.0,
+Ibizan Hound,,,0.0,1500.0,2.0,1.0,large,,64.0,25-40
+Norwegian Elkhound,,,1.0,448.0,,,medium,23.0,51.0,15-25
+Otterhound,,10.8,1.0,,2.0,1.0,large,44.0,65.0,25-40
+Petit Basset Griffon Vendeen,,12.7,0.0,400.0,,,small,,36.0,40-80
+Plott,,,0.0,,,,medium,23.0,57.0,
+Redbone Coonhound,,,0.0,425.0,,,large,,61.0,
+Scottish Deerhound,,8.7,2.0,,,,large,42.0,,25-40

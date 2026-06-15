@@ -1,0 +1,29 @@
+breed,score,longevity,ailments,purchase_price,grooming,children,size,weight,height,repetition
+Border Terrier,3.61,14.0,0.0,833.0,2.0,1.0,small,6.0,,15-25
+Cairn Terrier,3.53,13.84,2.0,435.0,2.0,1.0,small,6.0,25.0,15-25
+Miniature Schnauzer,3.19,11.81,2.0,715.0,2.0,2.0,small,7.0,33.0,5-15
+Australian Terrier,3.11,11.05,0.0,640.0,2.0,2.0,small,,27.0,15-25
+West Highland White Terrier,3.08,12.8,3.0,538.0,2.0,1.0,small,,27.0,25-40
+Bedlington Terrier,3.07,13.51,2.0,1058.0,2.0,2.0,small,9.0,,25-40
+Norfolk Terrier,2.71,13.07,0.0,2083.0,2.0,2.0,small,5.0,24.0,40-80
+Staffordshire Bull Terrier,2.48,12.05,1.0,1145.0,2.0,1.0,medium,14.0,38.0,25-40
+Dandie Dinmont Terrier,2.42,12.17,0.0,925.0,1.0,1.0,small,10.0,23.0,40-80
+Scottish Terrier,2.27,10.69,1.0,829.0,1.0,2.0,small,9.0,25.0,40-80
+Kerry Blue Terrier,2.13,9.4,1.0,1200.0,1.0,2.0,medium,17.0,47.0,15-25
+Bull Terrier,1.85,10.21,2.0,1085.0,2.0,2.0,medium,27.0,55.0,40-80
+Airedale Terrier,,11.45,1.0,733.0,,,medium,,58.0,15-25
+American Staffordshire Terrier,,,1.0,1043.0,,,medium,,46.0,15-25
+Cesky Terrier,,8.42,,,2.0,1.0,small,9.0,29.0,
+Glen of Imaal Terrier,,10.42,,,,,small,16.0,34.0,
+Irish Terrier,,,0.0,588.0,2.0,1.0,medium,12.0,46.0,25-40
+Lakeland Terrier,,,0.0,1093.0,2.0,1.0,small,8.0,37.0,40-80
+Manchester Terrier,,9.32,0.0,720.0,,,small,8.0,,15-25
+Miniature Bull Terrier,,6.6,0.0,1740.0,,,small,,30.0,
+Norwich Terrier,,,0.0,1245.0,2.0,2.0,small,5.0,25.0,15-25
+Parson Russell Terrier,,,0.0,528.0,2.0,2.0,small,7.0,34.0,
+Sealyham Terrier,,12.25,1.0,,,,small,11.0,27.0,40-80
+Skye Terrier,,11.0,0.0,550.0,,,small,18.0,25.0,40-80
+Smooth Fox Terrier,,13.17,0.0,575.0,,,small,8.0,38.0,25-40
+Soft-Coated Wheaten Terrier,,12.16,0.0,832.0,,,medium,16.0,46.0,25-40
+Welsh Terrier,,,0.0,843.0,2.0,1.0,small,9.0,38.0,25-40
+Wire Fox Terrier,,13.17,0.0,668.0,,,small,8.0,38.0,25-40

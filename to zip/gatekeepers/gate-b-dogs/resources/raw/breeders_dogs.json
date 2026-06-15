@@ -1,0 +1,66 @@
+[
+    {"breeder_id": 1, "breed": "Border Collie", "dob": "2022-01-15"},
+    {"breeder_id": 1, "breed": "Shetland Sheepdog", "dob": "2021-05-20"},
+    {"breeder_id": 1, "breed": "Labrador Retriever", "dob": "2021-11-11"},
+    {"breeder_id": 1, "breed": "Golden Retriever", "dob": "2020-08-30"},
+
+    {"breeder_id": 2, "breed": "German Shepherd", "dob": "2022-03-10"},
+    {"breeder_id": 2, "breed": "Rottweiler", "dob": "2021-07-25"},
+    {"breeder_id": 2, "breed": "Beagle", "dob": "2021-09-15"},
+    {"breeder_id": 2, "breed": "Poodle", "dob": "2020-12-20"},
+
+    {"breeder_id": 3, "breed": "Bulldog", "dob": "2022-02-10"},
+    {"breeder_id": 3, "breed": "Boxer", "dob": "2021-08-25"},
+    {"breeder_id": 3, "breed": "Dachshund", "dob": "2021-04-30"},
+    {"breeder_id": 3, "breed": "Shih Tzu", "dob": "2020-07-15"},
+
+    {"breeder_id": 4, "breed": "Chihuahua", "dob": "2022-01-05"},
+    {"breeder_id": 4, "breed": "Pomeranian", "dob": "2021-06-20"},
+    {"breeder_id": 4, "breed": "Yorkshire Terrier", "dob": "2021-03-10"},
+    {"breeder_id": 4, "breed": "Maltese", "dob": "2020-10-25"},
+
+    {"breeder_id": 5, "breed": "Cocker Spaniel", "dob": "2022-04-15"},
+    {"breeder_id": 5, "breed": "English Springer Spaniel", "dob": "2021-07-30"},
+    {"breeder_id": 5, "breed": "Welsh Springer Spaniel", "dob": "2021-02-20"},
+    {"breeder_id": 5, "breed": "Brittany", "dob": "2020-11-10"},
+
+    {"breeder_id": 6, "breed": "Australian Shepherd", "dob": "2022-03-25"},
+    {"breeder_id": 6, "breed": "Border Terrier", "dob": "2021-08-15"},
+    {"breeder_id": 6, "breed": "Cairn Terrier", "dob": "2021-05-05"},
+    {"breeder_id": 6, "breed": "West Highland White Terrier", "dob": "2020-12-30"},
+
+    {"breeder_id": 7, "breed": "Papillon", "dob": "2022-02-20"},
+    {"breeder_id": 7, "breed": "Affenpinscher", "dob": "2021-09-10"},
+    {"breeder_id": 7, "breed": "Dachshund", "dob": "2021-06-25"},
+    {"breeder_id": 7, "breed": "Miniature Schnauzer", "dob": "2020-11-15"},
+
+    {"breeder_id": 8, "breed": "Siberian Husky", "dob": "2022-01-30"},
+    {"breeder_id": 8, "breed": "Lhasa Apso", "dob": "2021-07-05"},
+    {"breeder_id": 8, "breed": "Chihuahua", "dob": "2021-04-15"},
+    {"breeder_id": 8, "breed": "Australian Cattle Dog", "dob": "2020-09-25"},
+
+    {"breeder_id": 9, "breed": "German Shepherd", "dob": "2022-03-10"},
+    {"breeder_id": 9, "breed": "Rottweiler", "dob": "2021-07-25"},
+    {"breeder_id": 9, "breed": "Beagle", "dob": "2021-09-15"},
+    {"breeder_id": 9, "breed": "Poodle", "dob": "2020-12-20"},
+
+    {"breeder_id": 10, "breed": "Bulldog", "dob": "2022-02-10"},
+    {"breeder_id": 10, "breed": "Boxer", "dob": "2021-08-25"},
+    {"breeder_id": 10, "breed": "Dachshund", "dob": "2021-04-30"},
+    {"breeder_id": 10, "breed": "Shih Tzu", "dob": "2020-07-15"},
+
+    {"breeder_id": 11, "breed": "Chihuahua", "dob": "2022-01-05"},
+    {"breeder_id": 11, "breed": "Pomeranian", "dob": "2021-06-20"},
+    {"breeder_id": 11, "breed": "Yorkshire Terrier", "dob": "2021-03-10"},
+    {"breeder_id": 11, "breed": "Maltese", "dob": "2020-10-25"},
+
+    {"breeder_id": 12, "breed": "Cocker Spaniel", "dob": "2022-04-15"},
+    {"breeder_id": 12, "breed": "English Springer Spaniel", "dob": "2021-07-30"},
+    {"breeder_id": 12, "breed": "Welsh Springer Spaniel", "dob": "2021-02-20"},
+    {"breeder_id": 12, "breed": "Brittany", "dob": "2020-11-10"},
+
+    {"breeder_id": 13, "breed": "Australian Shepherd", "dob": "2022-03-25"},
+    {"breeder_id": 13, "breed": "Border Terrier", "dob": "2021-08-15"},
+    {"breeder_id": 13, "breed": "Cairn Terrier", "dob": "2021-05-05"},
+    {"breeder_id": 13, "breed": "West Highland White Terrier", "dob": "2020-12-30"}
+]
