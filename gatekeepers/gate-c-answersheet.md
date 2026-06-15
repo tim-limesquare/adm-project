@@ -12,9 +12,9 @@
 
 ## Student Info
 
-**Name:** `<insert here>`
-**Class:** `<insert here>`
-**Teacher:** `<insert here>`
+**Name:** `Tim Veldhuis`
+**Class:** `Herkanser`
+**Teacher:** `Melanie Bonnes`
 
 ---
 
@@ -30,11 +30,11 @@ Define the grain for each fact table. Write it as: *"Each row represents one …
 
 **Primary grain:**
 
-`<insert grain statement here>`
+`Each row represents one student enrolment in one programme on one enrolment date`
 
 **Roll-up grain:**
 
-`<insert grain statement here>`
+`Each row represents one programme in one enrolment month`
 
 ---
 
@@ -44,21 +44,23 @@ Complete the table below for  **each fact table** . Justify why you chose that s
 
 ### Primary Grain Fact Table
 
-**Fact table name:** `<insert here>`
+**Fact table name:** `fct_enrolment_events`
 
 | Metric name  | Source field | Statistical operation | Justification |
 | ------------ | ------------ | --------------------- | ------------- |
-| `<insert>` | `<insert>` | `<insert>`          | `<insert>`  |
-| `<insert>` | `<insert>` | `<insert>`          | `<insert>`  |
+| `enrolment_count` | `enrolment_id` | `COUNT`          | `Elke rij in deze tabel stelt 1 inschrijving voor. Door enrolment_id te tellen krijg je het totaal aantal inschrijvingen.`  |
+| `late_enrolment_count` | `enrolment_period` | `SUM(CASE WHEN enrolment_period = 'late' THEN 1 else 0 END)`          | `Met deze metric kunnen we goed zien hoeveel inschrijvingen te laat zijn.`  |
+| `withdrawn_enrolment_count` | `enrolment_status` | `SUM(CASE WHEN enrolment_status = 'withdrawn' THEN 1 ELSE 0 END)` | `Hiermee kunnen we zien hoeveel inschrijvingen later zijn ingetrokken. Dit helpt om het verschil te zien tussen het totaal aantal inschrijvingen en de heoveel inschrijvingen daarvan ingetrokken wordt.` |
 
 ### Roll-up Grain Fact Table
 
-**Fact table name:** `<insert here>`
+**Fact table name:** `fct_enrolments_by_month`
 
 | Metric name  | Source field | Statistical operation | Justification |
 | ------------ | ------------ | --------------------- | ------------- |
-| `<insert>` | `<insert>` | `<insert>`          | `<insert>`  |
-| `<insert>` | `<insert>` | `<insert>`          | `<insert>`  |
+| `enrolment_count` | `enrolment_id` | `COUNT`          | `Op maandniveau tellen we per opleiding hoeveel inschrijvingen er in totaal waren. Door enrolment_id op te tellen krijg je het totale aantal per maand.`  |
+| `late_enrolment_count` | `enrolment_period` | `SUM(CASE WHEN enrolment_period = 'late' THEN 1 else 0 END)`          | `Met deze metric kunnen we zien hoeveel van de inschrijvingen in een maand te laat binnenkwamen. late inschrijvingen geven extra druk op de planning`  |
+| `withdrawn_enrolment_count` | `enrolment_status` | `SUM(CASE WHEN enrolment_status = 'withdrawn' THEN 1 ELSE 0 END)`          | `Deze metric laat zien hoeveel inschrijvingen in 1 maand zijn ingetrokken.`  |
 
 ---
 
@@ -66,7 +68,7 @@ Complete the table below for  **each fact table** . Justify why you chose that s
 
 **Screenshot of your full star model DBML diagram (fact tables + dimension tables + relationships):**
 
-![screenshot]
+![alt text](image-19.png)
 
 ---
 
@@ -76,15 +78,15 @@ Complete the table below for  **each fact table** . Justify why you chose that s
 
 * `models/mart/dim_*.sql` — list the dimension models you created:
 
-`<insert here>`
+`dim_programmes.sql, dim_date.sql, dim_month.sql, dim_enrolment_period.sql`
 
 * `models/mart/fct_*.sql` — list the fact models you created:
 
-`<insert here>`
+`fct_enrolment_events.sql, fct_enrolments_by_month.sql`
 
 **Screenshot — `dbt run` succeeding with all mart models built:**
 
-![screenshot]
+![alt text](image-20.png)
 
 ---
 
